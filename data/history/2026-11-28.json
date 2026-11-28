@@ -362,7 +362,7 @@
         {
           "repo": "brcly/TuxBox",
           "name": "TuxBox",
-          "matching_files": 16,
+          "matching_files": 20,
           "examples": [
             "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/memory_config_guest.cpp",
             "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/commands/copy_memory.rs",
@@ -550,11 +550,11 @@
         {
           "repo": "R0Y00/Xbox2Windows",
           "name": "Xbox2Windows",
-          "matching_files": 3,
+          "matching_files": 8,
           "examples": [
             "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_abi_probe.py",
-            "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_layouts.py",
-            "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_platform_profiles.py"
+            "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_exports.py",
+            "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_knowledge_report.py"
           ]
         },
         {
@@ -985,11 +985,11 @@
         {
           "repo": "brcly/TuxBox",
           "name": "TuxBox",
-          "matching_files": 175,
+          "matching_files": 195,
           "examples": [
             "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/d3d12_status.py",
-            "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/affine.hlsl",
-            "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/buffer_import_guest.cpp"
+            "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/address_uav.hlsl",
+            "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/address_uav_guest.cpp"
           ]
         },
         {
@@ -1044,7 +1044,7 @@
         {
           "repo": "R0Y00/Xbox2Windows",
           "name": "Xbox2Windows",
-          "matching_files": 22,
+          "matching_files": 23,
           "examples": [
             "https://github.com/R0Y00/Xbox2Windows/blob/main/src/dxil_module.h",
             "https://github.com/R0Y00/Xbox2Windows/blob/main/src/guest_shader_container.cpp",
@@ -1123,7 +1123,7 @@
         {
           "repo": "brcly/TuxBox",
           "name": "TuxBox",
-          "matching_files": 224,
+          "matching_files": 227,
           "examples": [
             "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/dxil_store.py",
             "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/shader_blob.py",
@@ -1182,7 +1182,7 @@
         {
           "repo": "ivall/xcl",
           "name": "XCL",
-          "matching_files": 4,
+          "matching_files": 5,
           "examples": [
             "https://github.com/ivall/xcl/blob/main/crates/xcl/src/gpu/texture.rs",
             "https://github.com/ivall/xcl/blob/main/crates/xcl/src/gpu/tiling.rs",
@@ -1376,7 +1376,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-11-28T08:00:06Z",
+  "generated_at": "2026-11-28T20:17:10Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1576,55 +1576,55 @@
       "branch_scanned": "main",
       "description_upstream": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
       "archived": false,
-      "stars": 2052,
+      "stars": 2057,
       "forks": 247,
-      "open_prs": 86,
-      "open_issues_estimate": 127,
+      "open_prs": 118,
+      "open_issues_estimate": 132,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 1000,
       "commits_30d_capped": true,
-      "last_commit_at": "2026-11-28T07:06:47Z",
-      "last_commit_sha": "c3204a9c2ad8289db93fff9d567c3a26b967c531",
-      "last_push_at": "2026-11-28T07:51:21Z",
-      "new_commits_since_scan": 107,
+      "last_commit_at": "2026-11-28T19:54:16Z",
+      "last_commit_sha": "8ecd30fef653fe12d8664aafd0617fad4e97cce5",
+      "last_push_at": "2026-11-28T19:54:16Z",
+      "new_commits_since_scan": 114,
       "latest_release": {
         "tag": "gpu-check-v0.1.0",
         "url": "https://github.com/R0Y00/Xbox2Windows/releases/tag/gpu-check-v0.1.0"
       },
       "recent_commits": [
         {
-          "sha": "c3204a9c2ad8289db93fff9d567c3a26b967c531",
-          "message": "compute: treat scalar min, max and absdiff as SCC writers (#3301)",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/c3204a9c2ad8289db93fff9d567c3a26b967c531",
-          "date": "2026-11-28T07:06:47Z"
+          "sha": "8ecd30fef653fe12d8664aafd0617fad4e97cce5",
+          "message": "Merge pull request #3345 from romn4rch/copilot/pr-3284-review-a5f70cea",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/8ecd30fef653fe12d8664aafd0617fad4e97cce5",
+          "date": "2026-11-28T19:54:16Z"
         },
         {
-          "sha": "336e1206b027409e791d506da70909a358891ccd",
-          "message": "runtime: bind published D16 buffer stores to typed UAVs (#3302)",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/336e1206b027409e791d506da70909a358891ccd",
-          "date": "2026-11-28T07:04:41Z"
+          "sha": "d86a848a640b37ac192bd2a0ca219799dc422d4b",
+          "message": "Merge pull request #3337 from Ammmae0x/shader/compile-sampled-pixel-cli",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/d86a848a640b37ac192bd2a0ca219799dc422d4b",
+          "date": "2026-11-28T19:49:09Z"
         },
         {
-          "sha": "ba70822363448da08f09a4a992bbd2470626f660",
-          "message": "compile_dxil: add --rekey mode matching shader_cache_rekey.py (#3014)",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/ba70822363448da08f09a4a992bbd2470626f660",
-          "date": "2026-11-28T07:02:04Z"
+          "sha": "7781a5f09a7cdaafdf0534fe7f99416a7b622aff",
+          "message": "Merge pull request #3315 from SimSalabimse/cursor/heap-record-index-temp-edb4",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/7781a5f09a7cdaafdf0534fe7f99416a7b622aff",
+          "date": "2026-11-28T19:44:10Z"
         },
         {
-          "sha": "bbf4687b9dc4e6f175b8d5eb8de53a961b982700",
-          "message": "bcpack: add standalone BC2/BC6H and exact BC1 reconstruction (#3293)",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/bbf4687b9dc4e6f175b8d5eb8de53a961b982700",
-          "date": "2026-11-28T06:44:08Z"
+          "sha": "543c250c0fe08206518080edcb665b2cf3034c21",
+          "message": "Merge pull request #3387 from Not-Saii/startup/output-uav-interval-reasons",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/543c250c0fe08206518080edcb665b2cf3034c21",
+          "date": "2026-11-28T19:34:10Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
         "inventory": {
           "status": "ok",
           "truncated": false,
-          "source_files": 334,
+          "source_files": 344,
           "features": [
             {
               "id": "memory_management",
@@ -1637,11 +1637,11 @@
             },
             {
               "id": "gdk_services",
-              "matching_files": 3,
+              "matching_files": 8,
               "examples": [
                 "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_abi_probe.py",
-                "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_layouts.py",
-                "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_platform_profiles.py"
+                "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_exports.py",
+                "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/gdk_knowledge_report.py"
               ]
             },
             {
@@ -1680,7 +1680,7 @@
             },
             {
               "id": "shaders",
-              "matching_files": 22,
+              "matching_files": 23,
               "examples": [
                 "https://github.com/R0Y00/Xbox2Windows/blob/main/src/dxil_module.h",
                 "https://github.com/R0Y00/Xbox2Windows/blob/main/src/guest_shader_container.cpp",
@@ -1741,7 +1741,7 @@
       "api_scan": {
         "status": "partial",
         "files_scanned": 48,
-        "candidate_files": 327,
+        "candidate_files": 337,
         "files_failed": 0,
         "truncated_tree": false,
         "limited": true,
@@ -1763,52 +1763,52 @@
       "branch_scanned": "main",
       "description_upstream": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
       "archived": false,
-      "stars": 8769,
-      "forks": 1223,
+      "stars": 8796,
+      "forks": 1226,
       "open_prs": null,
       "open_issues_estimate": null,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 1000,
       "commits_30d_capped": true,
-      "last_commit_at": "2026-11-28T03:27:04Z",
-      "last_commit_sha": "e429936c10a5b8aa09470ff99dfc8c8d3d8c56fd",
-      "last_push_at": "2026-11-28T04:12:53Z",
-      "new_commits_since_scan": 378,
+      "last_commit_at": "2026-11-28T19:48:18Z",
+      "last_commit_sha": "765b2c5bfff6754e8c9886a73e188a86aca3c64c",
+      "last_push_at": "2026-11-28T19:48:19Z",
+      "new_commits_since_scan": 539,
       "latest_release": null,
       "recent_commits": [
         {
-          "sha": "e429936c10a5b8aa09470ff99dfc8c8d3d8c56fd",
-          "message": "Merge pull request #3086 from Royalflamejlh/fix/prepare-compute-receipts",
-          "url": "https://github.com/xcl-dev/xcl/commit/e429936c10a5b8aa09470ff99dfc8c8d3d8c56fd",
-          "date": "2026-11-28T03:27:04Z"
+          "sha": "765b2c5bfff6754e8c9886a73e188a86aca3c64c",
+          "message": "Merge pull request #3203 from Kalmarv/merge/nvidia-dev-into-main",
+          "url": "https://github.com/xcl-dev/xcl/commit/765b2c5bfff6754e8c9886a73e188a86aca3c64c",
+          "date": "2026-11-28T19:48:18Z"
         },
         {
-          "sha": "392db2cfe026554881baaa593ab797b7c56ac763",
-          "message": "Merge pull request #3068 from RodrigoTorreao/pr/coherent-auto-cap",
-          "url": "https://github.com/xcl-dev/xcl/commit/392db2cfe026554881baaa593ab797b7c56ac763",
-          "date": "2026-11-28T03:26:25Z"
+          "sha": "daae0330b95c43b868f8957c29dc4ccae90ac8ef",
+          "message": "Recompiler: 2-D and 3-D compute groups take the direct DXIL route again",
+          "url": "https://github.com/xcl-dev/xcl/commit/daae0330b95c43b868f8957c29dc4ccae90ac8ef",
+          "date": "2026-11-28T19:40:42Z"
         },
         {
-          "sha": "5d2ea8f846a2de290fec1a51ede750e09563cfe2",
-          "message": "Merge pull request #2872 from Royalflamejlh/shader/quad-ballot-unrolled",
-          "url": "https://github.com/xcl-dev/xcl/commit/5d2ea8f846a2de290fec1a51ede750e09563cfe2",
-          "date": "2026-11-28T03:24:16Z"
+          "sha": "5eb483888eecb956983c4a7d16ab15a132100744",
+          "message": "Merge main (5b711248) into the nvidia-dev merge",
+          "url": "https://github.com/xcl-dev/xcl/commit/5eb483888eecb956983c4a7d16ab15a132100744",
+          "date": "2026-11-28T19:40:24Z"
         },
         {
-          "sha": "336fdddafbcb3c3db753629f5f79a9f44b6c4b9d",
-          "message": "Merge pull request #2965 from bmjask/stack/314-gpu-completion-receipts",
-          "url": "https://github.com/xcl-dev/xcl/commit/336fdddafbcb3c3db753629f5f79a9f44b6c4b9d",
-          "date": "2026-11-28T03:22:53Z"
+          "sha": "5b711248e2be2dcf8e8fb67eed7068d344a30567",
+          "message": "Merge pull request #3198 from bmjask/startup/history-preparation-telemetry",
+          "url": "https://github.com/xcl-dev/xcl/commit/5b711248e2be2dcf8e8fb67eed7068d344a30567",
+          "date": "2026-11-28T19:23:12Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
         "inventory": {
           "status": "ok",
           "truncated": false,
-          "source_files": 217,
+          "source_files": 240,
           "features": [
             {
               "id": "executable_loader",
@@ -1867,7 +1867,7 @@
             },
             {
               "id": "textures_resources",
-              "matching_files": 4,
+              "matching_files": 5,
               "examples": [
                 "https://github.com/ivall/xcl/blob/main/crates/xcl/src/gpu/texture.rs",
                 "https://github.com/ivall/xcl/blob/main/crates/xcl/src/gpu/tiling.rs",
@@ -1908,7 +1908,7 @@
       "api_scan": {
         "status": "partial",
         "files_scanned": 48,
-        "candidate_files": 203,
+        "candidate_files": 225,
         "files_failed": 0,
         "truncated_tree": false,
         "limited": true,
@@ -1930,8 +1930,8 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1848,
-      "forks": 124,
+      "stars": 1846,
+      "forks": 123,
       "open_prs": 25,
       "open_issues_estimate": 28,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
@@ -1968,7 +1968,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2180,7 +2180,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2299,7 +2299,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2433,48 +2433,48 @@
       "branch_scanned": "main",
       "description_upstream": "Experimental Xbox One (Durango) & Series X|S (Scarlett) compatibility layer for Windows",
       "archived": false,
-      "stars": 237,
+      "stars": 238,
       "forks": 15,
       "open_prs": 4,
       "open_issues_estimate": 8,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 433,
+      "commits_30d": 436,
       "commits_30d_capped": false,
-      "last_commit_at": "2026-11-28T07:57:28Z",
-      "last_commit_sha": "ce5df84f151a14da388304bd523fbadc8340a51e",
-      "last_push_at": "2026-11-28T07:57:46Z",
-      "new_commits_since_scan": 22,
+      "last_commit_at": "2026-11-28T11:00:09Z",
+      "last_commit_sha": "472bf0fbb6c7684babeffd320bdd69a189ac9f87",
+      "last_push_at": "2026-11-28T18:32:33Z",
+      "new_commits_since_scan": 3,
       "latest_release": {
         "tag": "0.0.8",
         "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.0.8"
       },
       "recent_commits": [
         {
+          "sha": "472bf0fbb6c7684babeffd320bdd69a189ac9f87",
+          "message": "fix(durango,d3d12x): bind multi-slot D3D11 SRVs, restore DBFZ User lookup, and fix placed-texture refcounts",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/472bf0fbb6c7684babeffd320bdd69a189ac9f87",
+          "date": "2026-11-28T11:00:09Z"
+        },
+        {
+          "sha": "a3d3fe2730e8b3f93fc4b1d16ca9d35e755ca6f7",
+          "message": "feat(d3d11x,d3d12x): preserve mapped 2D texture atlases across discards and wrap derived PSOs",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/a3d3fe2730e8b3f93fc4b1d16ca9d35e755ca6f7",
+          "date": "2026-11-28T09:01:11Z"
+        },
+        {
+          "sha": "4d968fdaa03201906850525f143acf5f6ea94908",
+          "message": "fix(durango,d3d12x): restore Terraria, Minecraft Preview, and Unity menus, align BC textures, and deduplicate shader SRV ranges",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/4d968fdaa03201906850525f143acf5f6ea94908",
+          "date": "2026-11-28T08:45:23Z"
+        },
+        {
           "sha": "ce5df84f151a14da388304bd523fbadc8340a51e",
           "message": "docs(compatibility): record hands-on verification states and regressions",
           "url": "https://github.com/sammwyy/xvalkyrie/commit/ce5df84f151a14da388304bd523fbadc8340a51e",
           "date": "2026-11-28T07:57:28Z"
-        },
-        {
-          "sha": "db95d227eba097bea0ba4a7d31e4dd418a340dd7",
-          "message": "fix(d3d11x,memory): populate placement buffer +0x30 base, expand UP templates, and use DiscardVirtualMemory",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/db95d227eba097bea0ba4a7d31e4dd418a340dd7",
-          "date": "2026-11-28T06:56:49Z"
-        },
-        {
-          "sha": "83e15fda850daf99a7000512db6f890155a01cf6",
-          "message": "feat(d3d11x,winrt): clamp SRV mip levels, support instanced context draws and multi-slot CE packets, and queue off-thread RunAsync",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/83e15fda850daf99a7000512db6f890155a01cf6",
-          "date": "2026-11-28T06:25:26Z"
-        },
-        {
-          "sha": "c341d861a6db09d158058a5af85d949c1a3a8107",
-          "message": "feat(d3d11x,kernel): rebind null-base placement buffers, honor context dirty bits, and throttle GetProcAddress logs",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/c341d861a6db09d158058a5af85d949c1a3a8107",
-          "date": "2026-11-28T05:29:24Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2606,48 +2606,48 @@
       "branch_scanned": "main",
       "description_upstream": "AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)",
       "archived": false,
-      "stars": 541,
-      "forks": 105,
-      "open_prs": 77,
+      "stars": 562,
+      "forks": 108,
+      "open_prs": 84,
       "open_issues_estimate": 31,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 1000,
       "commits_30d_capped": true,
-      "last_commit_at": "2026-11-28T00:01:45Z",
-      "last_commit_sha": "132da61504cc2c2d086796c468a8ace1759aba22",
-      "last_push_at": "2026-11-28T03:54:45Z",
-      "new_commits_since_scan": 29,
+      "last_commit_at": "2026-11-28T09:45:02Z",
+      "last_commit_sha": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+      "last_push_at": "2026-11-28T12:59:11Z",
+      "new_commits_since_scan": 9,
       "latest_release": {
         "tag": "launcher-v0.3.1",
         "url": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.1"
       },
       "recent_commits": [
         {
-          "sha": "132da61504cc2c2d086796c468a8ace1759aba22",
-          "message": "Merge pull request #564 from LooperSalty/perf/memory-stack",
-          "url": "https://github.com/LooperSalty/AnyXboxX/commit/132da61504cc2c2d086796c468a8ace1759aba22",
-          "date": "2026-11-28T00:01:45Z"
+          "sha": "66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+          "message": "Merge pull request #574 from LooperSalty/perf/lazy-back",
+          "url": "https://github.com/LooperSalty/AnyXboxX/commit/66b92fbe48c82ecbb334eba19c872f0c538ff1fb",
+          "date": "2026-11-28T09:45:02Z"
         },
         {
-          "sha": "e5db9fe7b2d847ae458ef146378b0688e2fd9d01",
-          "message": "Merge branch 'main' of https://github.com/LooperSalty/AnyXboxX into perf/memory-stack",
-          "url": "https://github.com/LooperSalty/AnyXboxX/commit/e5db9fe7b2d847ae458ef146378b0688e2fd9d01",
-          "date": "2026-11-27T23:54:52Z"
+          "sha": "8023ed1097534a9f6aeb94b86293c1f0c2e51a64",
+          "message": "Merge pull request #573 from LooperSalty/fix/run-warm-process-group",
+          "url": "https://github.com/LooperSalty/AnyXboxX/commit/8023ed1097534a9f6aeb94b86293c1f0c2e51a64",
+          "date": "2026-11-28T09:44:58Z"
         },
         {
-          "sha": "4079f2b50b073935a8c64bf575b15f87ec91989b",
-          "message": "Merge pull request #563 from LooperSalty/feat/victory-vicetay-4f15f09",
-          "url": "https://github.com/LooperSalty/AnyXboxX/commit/4079f2b50b073935a8c64bf575b15f87ec91989b",
-          "date": "2026-11-27T23:54:16Z"
+          "sha": "3fa09cd0e3ddb145b20abbe6adbef14bce803dbf",
+          "message": "Merge branch 'main' of https://github.com/LooperSalty/AnyXboxX into perf/lazy-back",
+          "url": "https://github.com/LooperSalty/AnyXboxX/commit/3fa09cd0e3ddb145b20abbe6adbef14bce803dbf",
+          "date": "2026-11-28T01:15:35Z"
         },
         {
-          "sha": "d0e126197cc99dbd8b34ebe64dcca613eb1df1e1",
-          "message": "Merge branch 'feat/victory-vicetay-4f15f09' into perf/memory-stack",
-          "url": "https://github.com/LooperSalty/AnyXboxX/commit/d0e126197cc99dbd8b34ebe64dcca613eb1df1e1",
-          "date": "2026-11-27T23:36:16Z"
+          "sha": "a7ec4e74ca3363853bee532e6cc9865164a31d92",
+          "message": "Merge branch 'main' of https://github.com/LooperSalty/AnyXboxX into fix/run-warm-process-group",
+          "url": "https://github.com/LooperSalty/AnyXboxX/commit/a7ec4e74ca3363853bee532e6cc9865164a31d92",
+          "date": "2026-11-28T01:15:32Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2777,10 +2777,10 @@
       "branch_scanned": "main",
       "description_upstream": "Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry",
       "archived": false,
-      "stars": 108,
-      "forks": 13,
+      "stars": 106,
+      "forks": 15,
       "open_prs": 2,
-      "open_issues_estimate": 9,
+      "open_issues_estimate": 14,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 378,
       "commits_30d_capped": false,
@@ -2818,7 +2818,7 @@
           "date": "2026-11-26T13:03:04Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2970,52 +2970,52 @@
       "branch_scanned": "main",
       "description_upstream": "Open-source Xbox Series X|S runtime and RDNA 2 shader translator for running unpacked console titles on Linux (via Proton) and Windows.",
       "archived": false,
-      "stars": 400,
-      "forks": 55,
-      "open_prs": 21,
-      "open_issues_estimate": 16,
+      "stars": 404,
+      "forks": 56,
+      "open_prs": 8,
+      "open_issues_estimate": 15,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 1000,
       "commits_30d_capped": true,
-      "last_commit_at": "2026-11-28T05:59:12Z",
-      "last_commit_sha": "cba382c4545575dc23e296e70c0e4a3de5608026",
-      "last_push_at": "2026-11-28T05:59:14Z",
-      "new_commits_since_scan": 120,
+      "last_commit_at": "2026-11-28T17:12:14Z",
+      "last_commit_sha": "b8355fa29e4625744dc02851773c0daf6b3ce8a0",
+      "last_push_at": "2026-11-28T17:12:16Z",
+      "new_commits_since_scan": 106,
       "latest_release": null,
       "recent_commits": [
         {
-          "sha": "cba382c4545575dc23e296e70c0e4a3de5608026",
-          "message": "d3d12: compare placed textures by digest instead of keeping a copy",
-          "url": "https://github.com/brcly/TuxBox/commit/cba382c4545575dc23e296e70c0e4a3de5608026",
-          "date": "2026-11-28T05:59:12Z"
+          "sha": "b8355fa29e4625744dc02851773c0daf6b3ce8a0",
+          "message": "Merge pull request #404 from KainanP/fix/windows-gpu-unit-tests",
+          "url": "https://github.com/brcly/TuxBox/commit/b8355fa29e4625744dc02851773c0daf6b3ce8a0",
+          "date": "2026-11-28T17:12:14Z"
         },
         {
-          "sha": "607106672941ea14894581079140e7ee581829a5",
-          "message": "d3d12: remove the splash code the repaint left unused",
-          "url": "https://github.com/brcly/TuxBox/commit/607106672941ea14894581079140e7ee581829a5",
-          "date": "2026-11-28T05:59:12Z"
+          "sha": "5de0e62b53f6cf3b017f8005024b9dac8c7884ab",
+          "message": "d3d12: reuse the buffers that hold a changed mip's bytes",
+          "url": "https://github.com/brcly/TuxBox/commit/5de0e62b53f6cf3b017f8005024b9dac8c7884ab",
+          "date": "2026-11-28T16:48:30Z"
         },
         {
-          "sha": "acaacf3cfc3e90ce64a0fb97bab374b5450e9c2e",
-          "message": "launcher: limit glibc arenas for Proton and Wine launches",
-          "url": "https://github.com/brcly/TuxBox/commit/acaacf3cfc3e90ce64a0fb97bab374b5450e9c2e",
-          "date": "2026-11-28T05:36:04Z"
+          "sha": "19dc351b4eca57067681db8d9dd41008b11c7647",
+          "message": "Merge pull request #385 from NickStallman/d3d12/fast-detile",
+          "url": "https://github.com/brcly/TuxBox/commit/19dc351b4eca57067681db8d9dd41008b11c7647",
+          "date": "2026-11-28T16:48:30Z"
         },
         {
-          "sha": "dd147122373e1876ce82bf86d39424201d4f474b",
-          "message": "launcher: rotate the NVIDIA cache on whichever of its files is full",
-          "url": "https://github.com/brcly/TuxBox/commit/dd147122373e1876ce82bf86d39424201d4f474b",
-          "date": "2026-11-28T05:33:16Z"
+          "sha": "b90cc37e7d8c9b0d0db2015839e72b406d59d227",
+          "message": "Merge pull request #393 from MathiewMay/d3d12-descriptor-history",
+          "url": "https://github.com/brcly/TuxBox/commit/b90cc37e7d8c9b0d0db2015839e72b406d59d227",
+          "date": "2026-11-28T16:48:29Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
         "inventory": {
           "status": "ok",
           "truncated": false,
-          "source_files": 889,
+          "source_files": 921,
           "features": [
             {
               "id": "executable_loader",
@@ -3026,7 +3026,7 @@
             },
             {
               "id": "memory_management",
-              "matching_files": 16,
+              "matching_files": 20,
               "examples": [
                 "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/memory_config_guest.cpp",
                 "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/commands/copy_memory.rs",
@@ -3051,16 +3051,16 @@
             },
             {
               "id": "d3d12",
-              "matching_files": 175,
+              "matching_files": 195,
               "examples": [
                 "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/d3d12_status.py",
-                "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/affine.hlsl",
-                "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/buffer_import_guest.cpp"
+                "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/address_uav.hlsl",
+                "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/address_uav_guest.cpp"
               ]
             },
             {
               "id": "shaders",
-              "matching_files": 224,
+              "matching_files": 227,
               "examples": [
                 "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/dxil_store.py",
                 "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/shader_blob.py",
@@ -3100,7 +3100,7 @@
       "api_scan": {
         "status": "partial",
         "files_scanned": 48,
-        "candidate_files": 837,
+        "candidate_files": 868,
         "files_failed": 0,
         "truncated_tree": false,
         "limited": true,
@@ -3160,7 +3160,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3275,7 +3275,7 @@
           "date": "2026-11-21T18:22:40Z"
         }
       ],
-      "last_successful_scan": "2026-11-28T08:00:06Z",
+      "last_successful_scan": "2026-11-28T20:17:10Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
