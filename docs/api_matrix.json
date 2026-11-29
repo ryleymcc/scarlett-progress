@@ -318,9 +318,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/d3d12x/mod.rs#L282",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/d3d12x/mod.rs#L287",
           "file": "crates/xcl/src/hle/d3d12x/mod.rs",
-          "line": 282
+          "line": 287
         },
         "drycheetah84/TomBox": {
           "status": "definition_candidate",
@@ -646,6 +646,147 @@
       }
     },
     {
+      "symbol": "AcpHalAllocateShapeContexts",
+      "group": "Audio",
+      "project_count": 6,
+      "candidate_count": 5,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/standin_exports.py#L44",
+          "file": "tools/standin_exports.py",
+          "line": 44
+        },
+        "drycheetah84/TomBox": {
+          "status": "definition_candidate",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/acphal/src/lib.rs#L184",
+          "file": "crates/compat/acphal/src/lib.rs",
+          "line": 184
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/acphal_shim.cpp#L143",
+          "file": "src/shims/acphal_shim.cpp",
+          "line": 143
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/acphal_shim.cpp#L1806",
+          "file": "src/shims/acphal_shim.cpp",
+          "line": 1806
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/acphal/acphal.cpp#L96",
+          "file": "src/shims/acphal/acphal.cpp",
+          "line": 96
+        },
+        "Ender-0001/GDKScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/AcpHal/DllMain.cpp#L13",
+          "file": "Libraries/AcpHal/DllMain.cpp",
+          "line": 13
+        }
+      }
+    },
+    {
+      "symbol": "AcpHalCreate",
+      "group": "Audio",
+      "project_count": 6,
+      "candidate_count": 5,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/standin_exports.py#L44",
+          "file": "tools/standin_exports.py",
+          "line": 44
+        },
+        "drycheetah84/TomBox": {
+          "status": "definition_candidate",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/acphal/src/lib.rs#L153",
+          "file": "crates/compat/acphal/src/lib.rs",
+          "line": 153
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/acphal_shim.cpp#L197",
+          "file": "src/shims/acphal_shim.cpp",
+          "line": 197
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/acphal_shim.cpp#L1774",
+          "file": "src/shims/acphal_shim.cpp",
+          "line": 1774
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/acphal/acphal.cpp#L68",
+          "file": "src/shims/acphal/acphal.cpp",
+          "line": 68
+        },
+        "Ender-0001/GDKScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/AcpHal/DllMain.cpp#L6",
+          "file": "Libraries/AcpHal/DllMain.cpp",
+          "line": 6
+        }
+      }
+    },
+    {
+      "symbol": "XGCreateTextureComputer",
+      "group": "Graphics",
+      "project_count": 7,
+      "candidate_count": 3,
+      "stub_count": 1,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/standin_exports.py#L71",
+          "file": "tools/standin_exports.py",
+          "line": 71
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/d3d12_xs/src/xone_tex.rs#L44",
+          "file": "crates/compat/d3d12_xs/src/xone_tex.rs",
+          "line": 44
+        },
+        "drycheetah84/TomBox": {
+          "status": "stub_candidate",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/xg_xs/src/lib.rs#L15",
+          "file": "crates/compat/xg_xs/src/lib.rs",
+          "line": 15
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_placement.cpp#L574",
+          "file": "src/runtime/libs/xmem/xmem_placement.cpp",
+          "line": 574
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1054",
+          "file": "src/shims/xg_xs_shim.cpp",
+          "line": 1054
+        },
+        "brcly/TuxBox": {
+          "status": "definition_candidate",
+          "source": "https://github.com/brcly/TuxBox/blob/main/tools/reference/xg-proxy/proxy.c#L52",
+          "file": "tools/reference/xg-proxy/proxy.c",
+          "line": 52
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xg_xs/xg_xs.cpp#L826",
+          "file": "src/shims/xg_xs/xg_xs.cpp",
+          "line": 826
+        }
+      }
+    },
+    {
       "symbol": "GameInputCreate",
       "group": "Input",
       "project_count": 7,
@@ -654,9 +795,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/gameinput.cpp#L962",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/gameinput.cpp#L964",
           "file": "src/startup_stubs/gameinput.cpp",
-          "line": 962
+          "line": 964
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1185,129 +1326,6 @@
           "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/user.rs#L289",
           "file": "crates/anyxboxx-xgameruntime/src/user.rs",
           "line": 289
-        }
-      }
-    },
-    {
-      "symbol": "AcpHalAllocateShapeContexts",
-      "group": "Audio",
-      "project_count": 5,
-      "candidate_count": 5,
-      "stub_count": 0,
-      "sources": {
-        "drycheetah84/TomBox": {
-          "status": "definition_candidate",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/acphal/src/lib.rs#L184",
-          "file": "crates/compat/acphal/src/lib.rs",
-          "line": 184
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/acphal_shim.cpp#L143",
-          "file": "src/shims/acphal_shim.cpp",
-          "line": 143
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/acphal_shim.cpp#L1806",
-          "file": "src/shims/acphal_shim.cpp",
-          "line": 1806
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/acphal/acphal.cpp#L96",
-          "file": "src/shims/acphal/acphal.cpp",
-          "line": 96
-        },
-        "Ender-0001/GDKScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/AcpHal/DllMain.cpp#L13",
-          "file": "Libraries/AcpHal/DllMain.cpp",
-          "line": 13
-        }
-      }
-    },
-    {
-      "symbol": "AcpHalCreate",
-      "group": "Audio",
-      "project_count": 5,
-      "candidate_count": 5,
-      "stub_count": 0,
-      "sources": {
-        "drycheetah84/TomBox": {
-          "status": "definition_candidate",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/acphal/src/lib.rs#L153",
-          "file": "crates/compat/acphal/src/lib.rs",
-          "line": 153
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/acphal_shim.cpp#L197",
-          "file": "src/shims/acphal_shim.cpp",
-          "line": 197
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/acphal_shim.cpp#L1774",
-          "file": "src/shims/acphal_shim.cpp",
-          "line": 1774
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/acphal/acphal.cpp#L68",
-          "file": "src/shims/acphal/acphal.cpp",
-          "line": 68
-        },
-        "Ender-0001/GDKScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/AcpHal/DllMain.cpp#L6",
-          "file": "Libraries/AcpHal/DllMain.cpp",
-          "line": 6
-        }
-      }
-    },
-    {
-      "symbol": "XGCreateTextureComputer",
-      "group": "Graphics",
-      "project_count": 6,
-      "candidate_count": 3,
-      "stub_count": 1,
-      "sources": {
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/d3d12_xs/src/xone_tex.rs#L44",
-          "file": "crates/compat/d3d12_xs/src/xone_tex.rs",
-          "line": 44
-        },
-        "drycheetah84/TomBox": {
-          "status": "stub_candidate",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/xg_xs/src/lib.rs#L15",
-          "file": "crates/compat/xg_xs/src/lib.rs",
-          "line": 15
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_placement.cpp#L574",
-          "file": "src/runtime/libs/xmem/xmem_placement.cpp",
-          "line": 574
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1054",
-          "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1054
-        },
-        "brcly/TuxBox": {
-          "status": "definition_candidate",
-          "source": "https://github.com/brcly/TuxBox/blob/main/tools/reference/xg-proxy/proxy.c#L52",
-          "file": "tools/reference/xg-proxy/proxy.c",
-          "line": 52
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xg_xs/xg_xs.cpp#L826",
-          "file": "src/shims/xg_xs/xg_xs.cpp",
-          "line": 826
         }
       }
     },
@@ -1938,6 +1956,45 @@
           "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L174",
           "file": "src/shims/xgameruntime/xgameruntime.cpp",
           "line": 174
+        }
+      }
+    },
+    {
+      "symbol": "AcpHalReleaseShapeContexts",
+      "group": "Audio",
+      "project_count": 5,
+      "candidate_count": 4,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/standin_exports.py#L43",
+          "file": "tools/standin_exports.py",
+          "line": 43
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/acphal_shim.cpp#L208",
+          "file": "src/shims/acphal_shim.cpp",
+          "line": 208
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/acphal_shim.cpp#L1974",
+          "file": "src/shims/acphal_shim.cpp",
+          "line": 1974
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/acphal/acphal.cpp#L108",
+          "file": "src/shims/acphal/acphal.cpp",
+          "line": 108
+        },
+        "Ender-0001/GDKScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/AcpHal/DllMain.cpp#L19",
+          "file": "Libraries/AcpHal/DllMain.cpp",
+          "line": 19
         }
       }
     },
@@ -2626,39 +2683,6 @@
       }
     },
     {
-      "symbol": "AcpHalReleaseShapeContexts",
-      "group": "Audio",
-      "project_count": 4,
-      "candidate_count": 4,
-      "stub_count": 0,
-      "sources": {
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/acphal_shim.cpp#L208",
-          "file": "src/shims/acphal_shim.cpp",
-          "line": 208
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/acphal_shim.cpp#L1974",
-          "file": "src/shims/acphal_shim.cpp",
-          "line": 1974
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/acphal/acphal.cpp#L108",
-          "file": "src/shims/acphal/acphal.cpp",
-          "line": 108
-        },
-        "Ender-0001/GDKScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/AcpHal/DllMain.cpp#L19",
-          "file": "Libraries/AcpHal/DllMain.cpp",
-          "line": 19
-        }
-      }
-    },
-    {
       "symbol": "XMemTransferMemory",
       "group": "Memory",
       "project_count": 5,
@@ -2745,9 +2769,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L1277",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L1279",
           "file": "src/xmem_mapped_pages.cpp",
-          "line": 1277
+          "line": 1279
         },
         "drycheetah84/TomBox": {
           "status": "definition_candidate",
@@ -2823,9 +2847,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L2314",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L2316",
           "file": "src/xmem_mapped_pages.cpp",
-          "line": 2314
+          "line": 2316
         },
         "drycheetah84/TomBox": {
           "status": "definition_candidate",
@@ -4200,9 +4224,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L2340",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L2342",
           "file": "src/xmem_mapped_pages.cpp",
-          "line": 2340
+          "line": 2342
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -4716,6 +4740,33 @@
           "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_api_tables.cpp#L177",
           "file": "src/shims/xgr_api_tables.cpp",
           "line": 177
+        }
+      }
+    },
+    {
+      "symbol": "XGSuggestSwizzleMode",
+      "group": "Graphics",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/tools/standin_exports.py#L71",
+          "file": "tools/standin_exports.py",
+          "line": 71
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1317",
+          "file": "src/shims/xg_xs_shim.cpp",
+          "line": 1317
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xg_xs/xg_xs.cpp#L853",
+          "file": "src/shims/xg_xs/xg_xs.cpp",
+          "line": 853
         }
       }
     },
@@ -6495,27 +6546,6 @@
           "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_user.rs#L491",
           "file": "crates/compat/compat-common/src/gdk_user.rs",
           "line": 491
-        }
-      }
-    },
-    {
-      "symbol": "XGSuggestSwizzleMode",
-      "group": "Graphics",
-      "project_count": 2,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "californiaAlmonds/OpenScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1317",
-          "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1317
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xg_xs/xg_xs.cpp#L853",
-          "file": "src/shims/xg_xs/xg_xs.cpp",
-          "line": 853
         }
       }
     },
@@ -17041,5 +17071,5 @@
       }
     }
   ],
-  "generated_at": "2026-11-29T07:39:29Z"
+  "generated_at": "2026-11-29T20:40:21Z"
 }
