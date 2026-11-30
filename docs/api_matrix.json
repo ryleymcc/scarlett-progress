@@ -1,7 +1,7 @@
 {
   "method": "Automatic regex-based source-body/mention scan; not actual runtime compatibility",
   "files_per_repo_limit": 48,
-  "total_symbols": 972,
+  "total_symbols": 971,
   "display_limit": 700,
   "truncated": true,
   "repositories_scanned": 11,
@@ -21,9 +21,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/d3d12x/mod.rs#L161",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/d3d12x/mod.rs#L163",
           "file": "crates/xcl/src/hle/d3d12x/mod.rs",
-          "line": 161
+          "line": 163
         },
         "omonkeyz/xbox-emulator": {
           "status": "reference",
@@ -45,9 +45,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3052",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3059",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3052
+          "line": 3059
         },
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
@@ -108,9 +108,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/device/title_memory.rs#L25",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/device/title_memory.rs#L28",
           "file": "runtime/d3d12/src/device/title_memory.rs",
-          "line": 25
+          "line": 28
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -165,9 +165,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/device/title_memory.rs#L27",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/device/title_memory.rs#L29",
           "file": "runtime/d3d12/src/device/title_memory.rs",
-          "line": 27
+          "line": 29
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -234,9 +234,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/services.rs#L152",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/services.rs#L227",
           "file": "runtime/xgameruntime/src/services.rs",
-          "line": 152
+          "line": 227
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -297,9 +297,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/services.rs#L216",
-          "file": "runtime/xgameruntime/src/services.rs",
-          "line": 216
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/services/user.rs#L42",
+          "file": "runtime/xgameruntime/src/services/user.rs",
+          "line": 42
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -318,9 +318,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/d3d12x/mod.rs#L287",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/d3d12x/mod.rs#L289",
           "file": "crates/xcl/src/hle/d3d12x/mod.rs",
-          "line": 287
+          "line": 289
         },
         "drycheetah84/TomBox": {
           "status": "definition_candidate",
@@ -336,9 +336,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3055",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3062",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3055
+          "line": 3062
         },
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
@@ -570,9 +570,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L56",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L77",
           "file": "runtime/xmem/xmem.h",
-          "line": 56
+          "line": 77
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -627,9 +627,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L54",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L74",
           "file": "runtime/xmem/xmem.h",
-          "line": 54
+          "line": 74
         },
         "jadeowaowa/scarlett-layer": {
           "status": "stub_candidate",
@@ -1056,9 +1056,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L510",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L536",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 510
+          "line": 536
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1101,9 +1101,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L465",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L491",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 465
+          "line": 491
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1146,9 +1146,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L546",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 546
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1098",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 1098
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1389,9 +1389,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L314",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L321",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 314
+          "line": 321
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1434,9 +1434,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L218",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L225",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 218
+          "line": 225
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1479,9 +1479,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L541",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L558",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 541
+          "line": 558
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1524,9 +1524,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L302",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L309",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 302
+          "line": 309
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1569,9 +1569,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L531",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L548",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 531
+          "line": 548
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1614,9 +1614,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L201",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L208",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 201
+          "line": 208
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1659,9 +1659,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L206",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L213",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 206
+          "line": 213
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1704,9 +1704,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L489",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L506",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 489
+          "line": 506
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1749,9 +1749,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L500",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L517",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 500
+          "line": 517
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1794,9 +1794,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L552",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L569",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 552
+          "line": 569
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1839,9 +1839,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L603",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L620",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 603
+          "line": 620
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -1884,9 +1884,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L612",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L629",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 612
+          "line": 629
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -2433,9 +2433,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L562",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L579",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 562
+          "line": 579
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -2562,9 +2562,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L926",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L997",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 926
+          "line": 997
         },
         "omonkeyz/xbox-emulator": {
           "status": "reference",
@@ -2748,9 +2748,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L68",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L89",
           "file": "runtime/xmem/xmem.h",
-          "line": 68
+          "line": 89
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2787,9 +2787,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L72",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L93",
           "file": "runtime/xmem/xmem.h",
-          "line": 72
+          "line": 93
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2865,9 +2865,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L69",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L90",
           "file": "runtime/xmem/xmem.h",
-          "line": 69
+          "line": 90
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2892,9 +2892,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L275",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L282",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 275
+          "line": 282
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -2931,9 +2931,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L399",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L416",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 399
+          "line": 416
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -2970,9 +2970,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L225",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L232",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 225
+          "line": 232
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3009,9 +3009,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L191",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L198",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 191
+          "line": 198
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3048,9 +3048,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L465",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L482",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 465
+          "line": 482
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3087,9 +3087,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L596",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L613",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 596
+          "line": 613
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3414,9 +3414,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L64",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L85",
           "file": "runtime/xmem/xmem.h",
-          "line": 64
+          "line": 85
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -3441,9 +3441,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L405",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L422",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 405
+          "line": 422
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -3480,9 +3480,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L244",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L251",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 244
+          "line": 251
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -3519,9 +3519,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L250",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L257",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 250
+          "line": 257
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -3558,9 +3558,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L953",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1024",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 953
+          "line": 1024
         },
         "omonkeyz/xbox-emulator": {
           "status": "reference",
@@ -3624,9 +3624,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L371",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L390",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 371
+          "line": 390
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3690,9 +3690,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L482",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L508",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 482
+          "line": 508
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3723,9 +3723,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L497",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L523",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 497
+          "line": 523
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3756,9 +3756,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L628",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L682",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 628
+          "line": 682
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3789,9 +3789,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L473",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L499",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 473
+          "line": 499
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3822,9 +3822,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L708",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L762",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 708
+          "line": 762
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3855,9 +3855,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L671",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L725",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 671
+          "line": 725
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3888,9 +3888,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L644",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L698",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 644
+          "line": 698
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3921,9 +3921,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L522",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L548",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 522
+          "line": 548
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3954,9 +3954,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L533",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L559",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 533
+          "line": 559
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3987,9 +3987,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L567",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L598",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 567
+          "line": 598
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -4020,9 +4020,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L729",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L783",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 729
+          "line": 783
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -4053,9 +4053,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L698",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L752",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 698
+          "line": 752
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -4216,6 +4216,45 @@
       }
     },
     {
+      "symbol": "XGameRuntimeFeature",
+      "group": "Graphics",
+      "project_count": 5,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L528",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 528
+        },
+        "Freminet/ScarlettX": {
+          "status": "reference",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/include/scarlettx/gdk/xgameruntime_abi.h#L46",
+          "file": "include/scarlettx/gdk/xgameruntime_abi.h",
+          "line": 46
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L496",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 496
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L56",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 56
+        },
+        "brcly/TuxBox": {
+          "status": "reference",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/probe.rs#L25",
+          "file": "runtime/xgameruntime/src/probe.rs",
+          "line": 25
+        }
+      }
+    },
+    {
       "symbol": "XMemMapPhysicalPagesScatter",
       "group": "Memory",
       "project_count": 4,
@@ -4236,9 +4275,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L70",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L91",
           "file": "runtime/xmem/xmem.h",
-          "line": 70
+          "line": 91
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -4323,9 +4362,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L287",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L294",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 287
+          "line": 294
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -4356,9 +4395,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L298",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L305",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 298
+          "line": 305
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -4389,9 +4428,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L377",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L395",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 377
+          "line": 395
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -4422,9 +4461,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L363",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gamesave.rs#L381",
           "file": "crates/xcl/src/hle/xgameruntime/gamesave.rs",
-          "line": 363
+          "line": 381
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -4455,9 +4494,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L961",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1032",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 961
+          "line": 1032
         },
         "omonkeyz/xbox-emulator": {
           "status": "reference",
@@ -5032,39 +5071,6 @@
       }
     },
     {
-      "symbol": "XGameRuntimeFeature",
-      "group": "Graphics",
-      "project_count": 4,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L528",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 528
-        },
-        "Freminet/ScarlettX": {
-          "status": "reference",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/include/scarlettx/gdk/xgameruntime_abi.h#L46",
-          "file": "include/scarlettx/gdk/xgameruntime_abi.h",
-          "line": 46
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L496",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 496
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L56",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 56
-        }
-      }
-    },
-    {
       "symbol": "XInputGetState",
       "group": "Input",
       "project_count": 4,
@@ -5190,9 +5196,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/probe.rs#L20",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/probe.rs#L21",
           "file": "runtime/xgameruntime/src/probe.rs",
-          "line": 20
+          "line": 21
         }
       }
     },
@@ -6096,9 +6102,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L973",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1044",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 973
+          "line": 1044
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -6504,9 +6510,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L891",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L934",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 891
+          "line": 934
         },
         "omonkeyz/xbox-emulator": {
           "status": "reference",
@@ -6531,9 +6537,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L907",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L952",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 907
+          "line": 952
         },
         "omonkeyz/xbox-emulator": {
           "status": "reference",
@@ -6696,9 +6702,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3056",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3063",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3056
+          "line": 3063
         },
         "brcly/TuxBox": {
           "status": "reference",
@@ -7843,6 +7849,33 @@
       }
     },
     {
+      "symbol": "XStoreQueryPackageIdentifier",
+      "group": "Store & licensing",
+      "project_count": 3,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L184",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 184
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L187",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 187
+        },
+        "brcly/TuxBox": {
+          "status": "reference",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/services.rs#L1077",
+          "file": "runtime/xgameruntime/src/services.rs",
+          "line": 1077
+        }
+      }
+    },
+    {
       "symbol": "XSystemDeviceType",
       "group": "System",
       "project_count": 3,
@@ -8256,9 +8289,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/networking.rs#L592",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/networking.rs#L610",
           "file": "crates/xcl/src/hle/xgameruntime/networking.rs",
-          "line": 592
+          "line": 610
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -8466,9 +8499,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/networking.rs#L618",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/networking.rs#L636",
           "file": "crates/xcl/src/hle/xgameruntime/networking.rs",
-          "line": 618
+          "line": 636
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -8508,9 +8541,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/networking.rs#L631",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/networking.rs#L649",
           "file": "crates/xcl/src/hle/xgameruntime/networking.rs",
-          "line": 631
+          "line": 649
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -8550,9 +8583,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/networking.rs#L452",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/networking.rs#L472",
           "file": "crates/xcl/src/hle/xgameruntime/networking.rs",
-          "line": 452
+          "line": 472
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -8781,9 +8814,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L935",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1006",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 935
+          "line": 1006
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -8802,9 +8835,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3057",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3064",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3057
+          "line": 3064
         },
         "brcly/TuxBox": {
           "status": "reference",
@@ -8829,9 +8862,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3058",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3065",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3058
+          "line": 3065
         }
       }
     },
@@ -9180,9 +9213,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L976",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1047",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 976
+          "line": 1047
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -9348,9 +9381,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L991",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1062",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 991
+          "line": 1062
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -12294,9 +12327,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L66",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L87",
           "file": "runtime/xmem/xmem.h",
-          "line": 66
+          "line": 87
         }
       }
     },
@@ -13666,27 +13699,6 @@
       }
     },
     {
-      "symbol": "XStoreQueryPackageIdentifier",
-      "group": "Store & licensing",
-      "project_count": 2,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L184",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 184
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L187",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 187
-        }
-      }
-    },
-    {
       "symbol": "XStoreQueryPackageUpdatesAsync",
       "group": "Store & licensing",
       "project_count": 2,
@@ -14667,9 +14679,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/probe.rs#L22",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/probe.rs#L23",
           "file": "runtime/xgameruntime/src/probe.rs",
-          "line": 22
+          "line": 23
         }
       }
     },
@@ -16074,9 +16086,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L556",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L582",
           "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 556
+          "line": 582
         }
       }
     },
@@ -17071,5 +17083,5 @@
       }
     }
   ],
-  "generated_at": "2026-11-29T20:40:21Z"
+  "generated_at": "2026-11-30T08:39:03Z"
 }
