@@ -15,20 +15,20 @@ There is no reliable single percentage for “GTA VI emulation progress.” Comm
 ## Master status
 
 <!-- TRACKER_TABLE_START -->
-Latest snapshot: **2026-11-30T08:39:03Z**. Every count is upstream activity, **not** game compatibility.
+Latest snapshot: **2026-12-01T02:30:31Z**. Every count is upstream activity, **not** game compatibility.
 
 | Project | Commits (30d) | Last code commit | Open PRs | Stars | Published metrics |
 |---|---:|---|---:|---:|---:|
 | [Leonida](https://github.com/ItsNotRexed/Leonida) | 1000+ | 2026-11-23 ⚠ stale | ? | 17313 | 1 tracked |
-| [Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | 1000+ | 2026-11-30 | 134 | 2079 | 2 tracked |
-| [XCL](https://github.com/ivall/xcl) | 1000+ | 2026-11-30 | ? | 8895 | 1 tracked |
-| [Xbox Emulator](https://github.com/omonkeyz/xbox-emulator) | 595 | 2026-11-25 | 25 | 1849 | 2 tracked |
-| [TomBox](https://github.com/drycheetah84/TomBox) | 142 | 2026-11-22 | 1 | 100 | 0 tracked |
-| [ScarlettX](https://github.com/Freminet/ScarlettX) | 57 | 2026-11-22 | 34 | 269 | 2 tracked |
-| [xvalkyrie](https://github.com/sammwyy/xvalkyrie) | 458 | 2026-11-30 | 4 | 247 | 0 tracked |
-| [AnyXboxX](https://github.com/LooperSalty/AnyXboxX) | 1000+ | 2026-11-28 | 74 | 588 | 0 tracked |
-| [OpenScarlett](https://github.com/californiaAlmonds/OpenScarlett) | 378 | 2026-11-26 | 2 | 106 | 2 tracked |
-| [TuxBox](https://github.com/brcly/TuxBox) | 1000+ | 2026-11-30 | 52 | 406 | 0 tracked |
+| [Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | 1000+ | 2026-12-01 | 125 | 2083 | 2 tracked |
+| [XCL](https://github.com/ivall/xcl) | 1000+ | 2026-11-30 | ? | 8934 | 1 tracked |
+| [Xbox Emulator](https://github.com/omonkeyz/xbox-emulator) | 595 | 2026-11-25 | 25 | 1840 | 2 tracked |
+| [TomBox](https://github.com/drycheetah84/TomBox) | 142 | 2026-11-22 | 1 | 99 | 0 tracked |
+| [ScarlettX](https://github.com/Freminet/ScarlettX) | 57 | 2026-11-22 | 34 | 267 | 2 tracked |
+| [xvalkyrie](https://github.com/sammwyy/xvalkyrie) | 450 | 2026-11-30 | 4 | 247 | 0 tracked |
+| [AnyXboxX](https://github.com/LooperSalty/AnyXboxX) | 1000+ | 2026-11-28 | 74 | 597 | 0 tracked |
+| [OpenScarlett](https://github.com/californiaAlmonds/OpenScarlett) | 378 | 2026-11-26 | 2 | 107 | 2 tracked |
+| [TuxBox](https://github.com/brcly/TuxBox) | 1000+ | 2026-12-01 | 30 | 416 | 0 tracked |
 | [scarlett-layer](https://github.com/jadeowaowa/scarlett-layer) | 161 | 2026-11-24 | 2 | 46 | 0 tracked |
 | [GDKScarlett](https://github.com/Ender-0001/GDKScarlett) | 2 | 2026-11-21 | 0 | 17 | 0 tracked |
 | [americas-recomp](https://github.com/realdody/americas-recomp) (`xbox-series` branch) | 1000+ | 2026-11-22 ⚠ stale | 7 | 536 | 0 tracked |
