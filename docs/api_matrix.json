@@ -1,10 +1,10 @@
 {
   "method": "Automatic regex-based source-body/mention scan; not actual runtime compatibility",
   "files_per_repo_limit": 48,
-  "total_symbols": 971,
+  "total_symbols": 969,
   "display_limit": 700,
   "truncated": true,
-  "repositories_scanned": 11,
+  "repositories_scanned": 10,
   "rows": [
     {
       "symbol": "D3D12XboxCreateDevice",
@@ -70,246 +70,6 @@
       }
     },
     {
-      "symbol": "XMemAlloc",
-      "group": "Memory",
-      "project_count": 8,
-      "candidate_count": 5,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_shim.cpp#L69",
-          "file": "src/xmem_shim.cpp",
-          "line": 69
-        },
-        "drycheetah84/TomBox": {
-          "status": "definition_candidate",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/xmem/src/lib.rs#L105",
-          "file": "crates/compat/xmem/src/lib.rs",
-          "line": 105
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1183",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 1183
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L485",
-          "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 485
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L98",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 98
-        },
-        "brcly/TuxBox": {
-          "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/device/title_memory.rs#L28",
-          "file": "runtime/d3d12/src/device/title_memory.rs",
-          "line": 28
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xmem/xmem.cpp#L845",
-          "file": "src/shims/xmem/xmem.cpp",
-          "line": 845
-        },
-        "Ender-0001/GDKScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/xmem/DllMain.cpp#L32",
-          "file": "Libraries/xmem/DllMain.cpp",
-          "line": 32
-        }
-      }
-    },
-    {
-      "symbol": "XMemFree",
-      "group": "Memory",
-      "project_count": 8,
-      "candidate_count": 5,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_shim.cpp#L97",
-          "file": "src/xmem_shim.cpp",
-          "line": 97
-        },
-        "drycheetah84/TomBox": {
-          "status": "definition_candidate",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/xmem/src/lib.rs#L121",
-          "file": "crates/compat/xmem/src/lib.rs",
-          "line": 121
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1195",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 1195
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L493",
-          "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 493
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L103",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 103
-        },
-        "brcly/TuxBox": {
-          "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/device/title_memory.rs#L29",
-          "file": "runtime/d3d12/src/device/title_memory.rs",
-          "line": 29
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xmem/xmem.cpp#L849",
-          "file": "src/shims/xmem/xmem.cpp",
-          "line": 849
-        },
-        "Ender-0001/GDKScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/xmem/DllMain.cpp#L42",
-          "file": "Libraries/xmem/DllMain.cpp",
-          "line": 42
-        }
-      }
-    },
-    {
-      "symbol": "XAsyncGetStatus",
-      "group": "Tasking & async",
-      "project_count": 9,
-      "candidate_count": 3,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L229",
-          "file": "src/xgameruntime_shim.cpp",
-          "line": 229
-        },
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L329",
-          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 329
-        },
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 19
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1096",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 1096
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L384",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
-          "line": 384
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/save_async.rs#L119",
-          "file": "crates/anyxboxx-xgameruntime/src/save_async.rs",
-          "line": 119
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L225",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 225
-        },
-        "brcly/TuxBox": {
-          "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/services.rs#L227",
-          "file": "runtime/xgameruntime/src/services.rs",
-          "line": 227
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L81",
-          "file": "src/shims/xgameruntime/xgameruntime.cpp",
-          "line": 81
-        }
-      }
-    },
-    {
-      "symbol": "XUserAddAsync",
-      "group": "Users & identity",
-      "project_count": 9,
-      "candidate_count": 3,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L709",
-          "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 709
-        },
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L517",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 517
-        },
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L173",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 173
-        },
-        "drycheetah84/TomBox": {
-          "status": "reference",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_user.rs#L211",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 211
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L412",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 412
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L15",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 15
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-report/src/gdk.rs#L238",
-          "file": "crates/anyxboxx-report/src/gdk.rs",
-          "line": 238
-        },
-        "brcly/TuxBox": {
-          "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/services/user.rs#L42",
-          "file": "runtime/xgameruntime/src/services/user.rs",
-          "line": 42
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L96",
-          "file": "src/shims/xgameruntime/xgameruntime.cpp",
-          "line": 96
-        }
-      }
-    },
-    {
       "symbol": "D3D12XboxSetProcessDebugFlags",
       "group": "Graphics",
       "project_count": 8,
@@ -367,9 +127,174 @@
       }
     },
     {
+      "symbol": "XAsyncGetStatus",
+      "group": "Tasking & async",
+      "project_count": 8,
+      "candidate_count": 3,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L229",
+          "file": "src/xgameruntime_shim.cpp",
+          "line": 229
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L329",
+          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
+          "line": 329
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 19
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1096",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 1096
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L384",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
+          "line": 384
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L225",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 225
+        },
+        "brcly/TuxBox": {
+          "status": "reference",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/services.rs#L227",
+          "file": "runtime/xgameruntime/src/services.rs",
+          "line": 227
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L81",
+          "file": "src/shims/xgameruntime/xgameruntime.cpp",
+          "line": 81
+        }
+      }
+    },
+    {
+      "symbol": "XUserAddAsync",
+      "group": "Users & identity",
+      "project_count": 8,
+      "candidate_count": 3,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L709",
+          "file": "src/startup_stubs/runtime_proxy.cpp",
+          "line": 709
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L517",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 517
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L173",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 173
+        },
+        "drycheetah84/TomBox": {
+          "status": "reference",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_user.rs#L211",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 211
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L412",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 412
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L15",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 15
+        },
+        "brcly/TuxBox": {
+          "status": "reference",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xgameruntime/src/services/user.rs#L42",
+          "file": "runtime/xgameruntime/src/services/user.rs",
+          "line": 42
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L96",
+          "file": "src/shims/xgameruntime/xgameruntime.cpp",
+          "line": 96
+        }
+      }
+    },
+    {
+      "symbol": "XMemAlloc",
+      "group": "Memory",
+      "project_count": 7,
+      "candidate_count": 4,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_shim.cpp#L69",
+          "file": "src/xmem_shim.cpp",
+          "line": 69
+        },
+        "drycheetah84/TomBox": {
+          "status": "definition_candidate",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/xmem/src/lib.rs#L105",
+          "file": "crates/compat/xmem/src/lib.rs",
+          "line": 105
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1183",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 1183
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L485",
+          "file": "src/runtime/libs/xmem/xmem_pages.cpp",
+          "line": 485
+        },
+        "brcly/TuxBox": {
+          "status": "reference",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/device/title_memory.rs#L28",
+          "file": "runtime/d3d12/src/device/title_memory.rs",
+          "line": 28
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xmem/xmem.cpp#L845",
+          "file": "src/shims/xmem/xmem.cpp",
+          "line": 845
+        },
+        "Ender-0001/GDKScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/xmem/DllMain.cpp#L32",
+          "file": "Libraries/xmem/DllMain.cpp",
+          "line": 32
+        }
+      }
+    },
+    {
       "symbol": "XMemAllocDefault",
       "group": "Memory",
-      "project_count": 8,
+      "project_count": 7,
       "candidate_count": 4,
       "stub_count": 0,
       "sources": {
@@ -397,12 +322,6 @@
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
           "line": 726
         },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/xmem.py#L40",
-          "file": "PrototypeScarlett/emu/hle/xmem.py",
-          "line": 40
-        },
         "brcly/TuxBox": {
           "status": "reference",
           "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L12",
@@ -424,9 +343,60 @@
       }
     },
     {
+      "symbol": "XMemFree",
+      "group": "Memory",
+      "project_count": 7,
+      "candidate_count": 4,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_shim.cpp#L97",
+          "file": "src/xmem_shim.cpp",
+          "line": 97
+        },
+        "drycheetah84/TomBox": {
+          "status": "definition_candidate",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/xmem/src/lib.rs#L121",
+          "file": "crates/compat/xmem/src/lib.rs",
+          "line": 121
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1195",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 1195
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L493",
+          "file": "src/runtime/libs/xmem/xmem_pages.cpp",
+          "line": 493
+        },
+        "brcly/TuxBox": {
+          "status": "reference",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/src/device/title_memory.rs#L29",
+          "file": "runtime/d3d12/src/device/title_memory.rs",
+          "line": 29
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xmem/xmem.cpp#L849",
+          "file": "src/shims/xmem/xmem.cpp",
+          "line": 849
+        },
+        "Ender-0001/GDKScarlett": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/xmem/DllMain.cpp#L42",
+          "file": "Libraries/xmem/DllMain.cpp",
+          "line": 42
+        }
+      }
+    },
+    {
       "symbol": "XMemFreeDefault",
       "group": "Memory",
-      "project_count": 8,
+      "project_count": 7,
       "candidate_count": 4,
       "stub_count": 0,
       "sources": {
@@ -454,12 +424,6 @@
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
           "line": 727
         },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/xmem.py#L50",
-          "file": "PrototypeScarlett/emu/hle/xmem.py",
-          "line": 50
-        },
         "brcly/TuxBox": {
           "status": "reference",
           "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L13",
@@ -477,63 +441,6 @@
           "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/xmem/DllMain.cpp#L50",
           "file": "Libraries/xmem/DllMain.cpp",
           "line": 50
-        }
-      }
-    },
-    {
-      "symbol": "XUserGetId",
-      "group": "Users & identity",
-      "project_count": 8,
-      "candidate_count": 3,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/api_trace.h#L43",
-          "file": "src/startup_stubs/api_trace.h",
-          "line": 43
-        },
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L563",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 563
-        },
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L437",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 437
-        },
-        "drycheetah84/TomBox": {
-          "status": "reference",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_user.rs#L474",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 474
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L471",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 471
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L19",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 19
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-report/src/gdk.rs#L239",
-          "file": "crates/anyxboxx-report/src/gdk.rs",
-          "line": 239
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L168",
-          "file": "src/shims/xgameruntime/xgameruntime.cpp",
-          "line": 168
         }
       }
     },
@@ -585,63 +492,6 @@
           "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/xmem/DllMain.cpp#L58",
           "file": "Libraries/xmem/DllMain.cpp",
           "line": 58
-        }
-      }
-    },
-    {
-      "symbol": "XMemGetWorkingSetStatistics",
-      "group": "Memory",
-      "project_count": 8,
-      "candidate_count": 1,
-      "stub_count": 3,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_shim.cpp#L133",
-          "file": "src/xmem_shim.cpp",
-          "line": 133
-        },
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/xtfdiaginfo/src/xmemi.rs#L47",
-          "file": "crates/compat/xtfdiaginfo/src/xmemi.rs",
-          "line": 47
-        },
-        "drycheetah84/TomBox": {
-          "status": "stub_candidate",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/xmem/src/lib.rs#L251",
-          "file": "crates/compat/xmem/src/lib.rs",
-          "line": 251
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L770",
-          "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 770
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "stub_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/xmem.py#L57",
-          "file": "PrototypeScarlett/emu/hle/xmem.py",
-          "line": 57
-        },
-        "brcly/TuxBox": {
-          "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L74",
-          "file": "runtime/xmem/xmem.h",
-          "line": 74
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "stub_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xmem/xmem.cpp#L924",
-          "file": "src/shims/xmem/xmem.cpp",
-          "line": 924
-        },
-        "Ender-0001/GDKScarlett": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/xmem/DllMain.cpp#L84",
-          "file": "Libraries/xmem/DllMain.cpp",
-          "line": 84
         }
       }
     },
@@ -991,6 +841,57 @@
       }
     },
     {
+      "symbol": "XUserGetId",
+      "group": "Users & identity",
+      "project_count": 7,
+      "candidate_count": 3,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/api_trace.h#L43",
+          "file": "src/startup_stubs/api_trace.h",
+          "line": 43
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L563",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 563
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L437",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 437
+        },
+        "drycheetah84/TomBox": {
+          "status": "reference",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_user.rs#L474",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 474
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L471",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 471
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L19",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 19
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L168",
+          "file": "src/shims/xgameruntime/xgameruntime.cpp",
+          "line": 168
+        }
+      }
+    },
+    {
       "symbol": "XUserGetLocalId",
       "group": "Users & identity",
       "project_count": 7,
@@ -1042,334 +943,52 @@
       }
     },
     {
-      "symbol": "XTaskQueueCloseHandle",
-      "group": "Tasking & async",
-      "project_count": 6,
-      "candidate_count": 4,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L233",
-          "file": "src/xgameruntime_shim.cpp",
-          "line": 233
-        },
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L536",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 536
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L565",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 565
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L76",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 76
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L114",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 114
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/task_queue.cpp#L348",
-          "file": "src/shims/xgameruntime/task_queue.cpp",
-          "line": 348
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueCreate",
-      "group": "Tasking & async",
-      "project_count": 6,
-      "candidate_count": 4,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L231",
-          "file": "src/xgameruntime_shim.cpp",
-          "line": 231
-        },
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L491",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 491
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L491",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 491
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L71",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 71
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L108",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 108
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/task_queue.cpp#L322",
-          "file": "src/shims/xgameruntime/task_queue.cpp",
-          "line": 322
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueDispatch",
-      "group": "Tasking & async",
-      "project_count": 6,
-      "candidate_count": 4,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L232",
-          "file": "src/xgameruntime_shim.cpp",
-          "line": 232
-        },
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1098",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 1098
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L618",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 618
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L75",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 75
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L119",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 119
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/task_queue.cpp#L334",
-          "file": "src/shims/xgameruntime/task_queue.cpp",
-          "line": 334
-        }
-      }
-    },
-    {
-      "symbol": "XAsyncBegin",
-      "group": "Tasking & async",
+      "symbol": "XMemGetWorkingSetStatistics",
+      "group": "Memory",
       "project_count": 7,
-      "candidate_count": 2,
-      "stub_count": 0,
+      "candidate_count": 1,
+      "stub_count": 2,
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L983",
-          "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 983
-        },
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L228",
-          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 228
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_shim.cpp#L133",
+          "file": "src/xmem_shim.cpp",
+          "line": 133
         },
         "omonkeyz/xbox-emulator": {
           "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 19
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1143",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 1143
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L388",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
-          "line": 388
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/save_async.rs#L90",
-          "file": "crates/anyxboxx-xgameruntime/src/save_async.rs",
-          "line": 90
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L206",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 206
-        }
-      }
-    },
-    {
-      "symbol": "XAsyncGetResultSize",
-      "group": "Tasking & async",
-      "project_count": 7,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L230",
-          "file": "src/xgameruntime_shim.cpp",
-          "line": 230
-        },
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L349",
-          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 349
-        },
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 19
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1112",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 1112
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L385",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
-          "line": 385
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/user.rs#L495",
-          "file": "crates/anyxboxx-xgameruntime/src/user.rs",
-          "line": 495
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L228",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 228
-        }
-      }
-    },
-    {
-      "symbol": "XUserCheckPrivilege",
-      "group": "Users & identity",
-      "project_count": 7,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L757",
-          "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 757
-        },
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L1331",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 1331
-        },
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L195",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 195
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/xtfdiaginfo/src/xmemi.rs#L47",
+          "file": "crates/compat/xtfdiaginfo/src/xmemi.rs",
+          "line": 47
         },
         "drycheetah84/TomBox": {
-          "status": "reference",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_user.rs#L233",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 233
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L548",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 548
+          "status": "stub_candidate",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/xmem/src/lib.rs#L251",
+          "file": "crates/compat/xmem/src/lib.rs",
+          "line": 251
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L28",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 28
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L770",
+          "file": "src/runtime/libs/xmem/xmem_pages.cpp",
+          "line": 770
         },
-        "LooperSalty/AnyXboxX": {
+        "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/user.rs#L289",
-          "file": "crates/anyxboxx-xgameruntime/src/user.rs",
-          "line": 289
-        }
-      }
-    },
-    {
-      "symbol": "XGameGetXboxTitleId",
-      "group": "Graphics",
-      "project_count": 6,
-      "candidate_count": 3,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L228",
-          "file": "src/xgameruntime_shim.cpp",
-          "line": 228
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L74",
+          "file": "runtime/xmem/xmem.h",
+          "line": 74
         },
-        "ivall/xcl": {
+        "jadeowaowa/scarlett-layer": {
+          "status": "stub_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xmem/xmem.cpp#L924",
+          "file": "src/shims/xmem/xmem.cpp",
+          "line": 924
+        },
+        "Ender-0001/GDKScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L1386",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 1386
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1307",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 1307
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L328",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 328
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L66",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 66
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L84",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/xmem/DllMain.cpp#L84",
+          "file": "Libraries/xmem/DllMain.cpp",
           "line": 84
         }
       }
@@ -1999,254 +1618,137 @@
       }
     },
     {
-      "symbol": "XGameRuntimeInitialize",
-      "group": "Graphics",
-      "project_count": 5,
-      "candidate_count": 4,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L178",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 178
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L304",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 304
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/lib.rs#L139",
-          "file": "crates/anyxboxx-xgameruntime/src/lib.rs",
-          "line": 139
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L80",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 80
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L64",
-          "file": "src/shims/xgameruntime/xgameruntime.cpp",
-          "line": 64
-        }
-      }
-    },
-    {
-      "symbol": "XGameRuntimeUninitialize",
-      "group": "Graphics",
-      "project_count": 5,
-      "candidate_count": 4,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L189",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 189
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L318",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 318
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L32",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 32
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L81",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 81
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L70",
-          "file": "src/shims/xgameruntime/xgameruntime.cpp",
-          "line": 70
-        }
-      }
-    },
-    {
-      "symbol": "XSystemGetDeviceType",
-      "group": "System",
-      "project_count": 5,
-      "candidate_count": 4,
+      "symbol": "XAsyncBegin",
+      "group": "Tasking & async",
+      "project_count": 6,
+      "candidate_count": 2,
       "stub_count": 0,
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L227",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L983",
+          "file": "src/startup_stubs/runtime_proxy.cpp",
+          "line": 983
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L228",
+          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
+          "line": 228
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 19
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1143",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 1143
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L388",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
+          "line": 388
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L206",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 206
+        }
+      }
+    },
+    {
+      "symbol": "XAsyncGetResultSize",
+      "group": "Tasking & async",
+      "project_count": 6,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L230",
           "file": "src/xgameruntime_shim.cpp",
-          "line": 227
+          "line": 230
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L234",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 234
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L349",
+          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
+          "line": 349
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 19
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L346",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1112",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 1112
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L385",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
+          "line": 385
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L228",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 228
+        }
+      }
+    },
+    {
+      "symbol": "XUserCheckPrivilege",
+      "group": "Users & identity",
+      "project_count": 6,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L757",
+          "file": "src/startup_stubs/runtime_proxy.cpp",
+          "line": 757
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L1331",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 1331
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L195",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 195
+        },
+        "drycheetah84/TomBox": {
+          "status": "reference",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_user.rs#L233",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 233
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L548",
           "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 346
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L21",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 21
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "definition_candidate",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L75",
-          "file": "src/shims/xgameruntime/xgameruntime.cpp",
-          "line": 75
-        }
-      }
-    },
-    {
-      "symbol": "XAsyncComplete",
-      "group": "Tasking & async",
-      "project_count": 6,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L279",
-          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 279
-        },
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 19
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1204",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 1204
+          "line": 548
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L391",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
-          "line": 391
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/save_async.rs#L63",
-          "file": "crates/anyxboxx-xgameruntime/src/save_async.rs",
-          "line": 63
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L221",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 221
-        }
-      }
-    },
-    {
-      "symbol": "XAsyncGetResult",
-      "group": "Tasking & async",
-      "project_count": 6,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L375",
-          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 375
-        },
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 19
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1213",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 1213
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L392",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
-          "line": 392
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/save_async.rs#L114",
-          "file": "crates/anyxboxx-xgameruntime/src/save_async.rs",
-          "line": 114
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L231",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 231
-        }
-      }
-    },
-    {
-      "symbol": "XAsyncSchedule",
-      "group": "Tasking & async",
-      "project_count": 6,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L261",
-          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 261
-        },
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
-          "file": "crates/compat/compat-common/src/gdk_user.rs",
-          "line": 19
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1178",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 1178
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L390",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
-          "line": 390
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/save_async.rs#L58",
-          "file": "crates/anyxboxx-xgameruntime/src/save_async.rs",
-          "line": 58
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L218",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 218
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L28",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 28
         }
       }
     },
@@ -2296,57 +1798,6 @@
       }
     },
     {
-      "symbol": "XAsyncBlock",
-      "group": "Tasking & async",
-      "project_count": 7,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L89",
-          "file": "src/xgameruntime_shim.cpp",
-          "line": 89
-        },
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L992",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 992
-        },
-        "Freminet/ScarlettX": {
-          "status": "reference",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/include/scarlettx/gdk/xgameruntime_abi.h#L166",
-          "file": "include/scarlettx/gdk/xgameruntime_abi.h",
-          "line": 166
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L18",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
-          "line": 18
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/local_storage_interface.cpp#L65",
-          "file": "runtime/xgameruntime/local_storage_interface.cpp",
-          "line": 65
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L177",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 177
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "reference",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/api_broker.cpp#L19",
-          "file": "src/shims/xgameruntime/api_broker.cpp",
-          "line": 19
-        }
-      }
-    },
-    {
       "symbol": "XGCreateTexture2DComputer",
       "group": "Graphics",
       "project_count": 5,
@@ -2382,45 +1833,6 @@
           "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/d3d12_x/XboxDevice.cpp#L987",
           "file": "Libraries/d3d12_x/XboxDevice.cpp",
           "line": 987
-        }
-      }
-    },
-    {
-      "symbol": "XGameRuntimeIsFeatureAvailable",
-      "group": "Graphics",
-      "project_count": 5,
-      "candidate_count": 3,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L193",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 193
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L323",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 323
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L322",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 322
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/system_interface.cpp#L90",
-          "file": "runtime/xgameruntime/system_interface.cpp",
-          "line": 90
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L82",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 82
         }
       }
     },
@@ -2464,41 +1876,119 @@
       }
     },
     {
-      "symbol": "XSystemGetConsoleId",
-      "group": "System",
+      "symbol": "XTaskQueueCloseHandle",
+      "group": "Tasking & async",
       "project_count": 5,
       "candidate_count": 3,
       "stub_count": 0,
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L226",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L233",
           "file": "src/xgameruntime_shim.cpp",
-          "line": 226
+          "line": 233
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L242",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 242
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L536",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 536
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L383",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 383
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L565",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 565
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L424",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L76",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 424
+          "line": 76
         },
-        "LooperSalty/AnyXboxX": {
+        "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L72",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 72
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/task_queue.cpp#L348",
+          "file": "src/shims/xgameruntime/task_queue.cpp",
+          "line": 348
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueCreate",
+      "group": "Tasking & async",
+      "project_count": 5,
+      "candidate_count": 3,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L231",
+          "file": "src/xgameruntime_shim.cpp",
+          "line": 231
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L491",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 491
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L491",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 491
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L71",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 71
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/task_queue.cpp#L322",
+          "file": "src/shims/xgameruntime/task_queue.cpp",
+          "line": 322
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueDispatch",
+      "group": "Tasking & async",
+      "project_count": 5,
+      "candidate_count": 3,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L232",
+          "file": "src/xgameruntime_shim.cpp",
+          "line": 232
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1098",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 1098
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L618",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 618
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L75",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 75
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/task_queue.cpp#L334",
+          "file": "src/shims/xgameruntime/task_queue.cpp",
+          "line": 334
         }
       }
     },
@@ -2718,6 +2208,45 @@
           "source": "https://github.com/Ender-0001/GDKScarlett/blob/main/Libraries/xmem/DllMain.cpp#L74",
           "file": "Libraries/xmem/DllMain.cpp",
           "line": 74
+        }
+      }
+    },
+    {
+      "symbol": "XGameGetXboxTitleId",
+      "group": "Graphics",
+      "project_count": 5,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L228",
+          "file": "src/xgameruntime_shim.cpp",
+          "line": 228
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L1386",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 1386
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1307",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 1307
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L328",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 328
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L84",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 84
         }
       }
     },
@@ -3112,7 +2641,7 @@
       }
     },
     {
-      "symbol": "XAsyncCancel",
+      "symbol": "XAsyncComplete",
       "group": "Tasking & async",
       "project_count": 5,
       "candidate_count": 2,
@@ -3120,270 +2649,255 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L446",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L279",
           "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 446
+          "line": 279
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 19
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1134",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1204",
           "file": "src/shims/xgr_task_queue.cpp",
-          "line": 1134
+          "line": 1204
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L386",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L391",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
-          "line": 386
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L38",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 38
+          "line": 391
         },
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L237",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L221",
           "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 237
-        }
-      }
-    },
-    {
-      "symbol": "XAsyncRun",
-      "group": "Tasking & async",
-      "project_count": 5,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L462",
-          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 462
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1258",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 1258
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L387",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
-          "line": 387
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L39",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 39
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L241",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 241
-        }
-      }
-    },
-    {
-      "symbol": "XSystemGetAnalyticsInfo",
-      "group": "System",
-      "project_count": 4,
-      "candidate_count": 3,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L275",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 275
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L350",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 350
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L379",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 379
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L87",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 87
-        }
-      }
-    },
-    {
-      "symbol": "XSystemGetAppSpecificDeviceId",
-      "group": "System",
-      "project_count": 4,
-      "candidate_count": 3,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L1314",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 1314
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L372",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 372
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L425",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 425
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L77",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 77
-        }
-      }
-    },
-    {
-      "symbol": "XSystemGetXboxLiveSandboxId",
-      "group": "System",
-      "project_count": 4,
-      "candidate_count": 3,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L246",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 246
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L394",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 394
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L424",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 424
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L82",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 82
-        }
-      }
-    },
-    {
-      "symbol": "XThreadAssertNotTimeSensitive",
-      "group": "Threading",
-      "project_count": 4,
-      "candidate_count": 3,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L221",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
           "line": 221
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1303",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 1303
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L88",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 88
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L28",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 28
         }
       }
     },
     {
-      "symbol": "XThreadIsTimeSensitive",
-      "group": "Threading",
-      "project_count": 4,
-      "candidate_count": 3,
+      "symbol": "XAsyncGetResult",
+      "group": "Tasking & async",
+      "project_count": 5,
+      "candidate_count": 2,
       "stub_count": 0,
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L210",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 210
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L375",
+          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
+          "line": 375
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 19
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1294",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 1294
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1213",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 1213
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L89",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L392",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
+          "line": 392
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L231",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 231
+        }
+      }
+    },
+    {
+      "symbol": "XAsyncSchedule",
+      "group": "Tasking & async",
+      "project_count": 5,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L261",
+          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
+          "line": 261
+        },
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_user.rs#L19",
+          "file": "crates/compat/compat-common/src/gdk_user.rs",
+          "line": 19
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1178",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 1178
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L390",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
+          "line": 390
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L218",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 218
+        }
+      }
+    },
+    {
+      "symbol": "XAsyncBlock",
+      "group": "Tasking & async",
+      "project_count": 6,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L89",
+          "file": "src/xgameruntime_shim.cpp",
           "line": 89
         },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L129",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 129
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L992",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 992
+        },
+        "Freminet/ScarlettX": {
+          "status": "reference",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/include/scarlettx/gdk/xgameruntime_abi.h#L166",
+          "file": "include/scarlettx/gdk/xgameruntime_abi.h",
+          "line": 166
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L18",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
+          "line": 18
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L177",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 177
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "reference",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/api_broker.cpp#L19",
+          "file": "src/shims/xgameruntime/api_broker.cpp",
+          "line": 19
         }
       }
     },
     {
-      "symbol": "XThreadSetTimeSensitive",
-      "group": "Threading",
+      "symbol": "XGameRuntimeInitialize",
+      "group": "Graphics",
       "project_count": 4,
       "candidate_count": 3,
       "stub_count": 0,
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L205",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L178",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 205
+          "line": 178
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1298",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L304",
           "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 1298
+          "line": 304
         },
-        "sammwyy/xvalkyrie": {
+        "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L86",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 86
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L80",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 80
         },
-        "LooperSalty/AnyXboxX": {
+        "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L124",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 124
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L64",
+          "file": "src/shims/xgameruntime/xgameruntime.cpp",
+          "line": 64
+        }
+      }
+    },
+    {
+      "symbol": "XGameRuntimeUninitialize",
+      "group": "Graphics",
+      "project_count": 4,
+      "candidate_count": 3,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L189",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 189
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L318",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 318
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L81",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 81
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L70",
+          "file": "src/shims/xgameruntime/xgameruntime.cpp",
+          "line": 70
+        }
+      }
+    },
+    {
+      "symbol": "XSystemGetDeviceType",
+      "group": "System",
+      "project_count": 4,
+      "candidate_count": 3,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L227",
+          "file": "src/xgameruntime_shim.cpp",
+          "line": 227
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L234",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 234
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L346",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 346
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "definition_candidate",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/xgameruntime.cpp#L75",
+          "file": "src/shims/xgameruntime/xgameruntime.cpp",
+          "line": 75
         }
       }
     },
@@ -3616,6 +3130,39 @@
       }
     },
     {
+      "symbol": "XGameRuntimeIsFeatureAvailable",
+      "group": "Graphics",
+      "project_count": 4,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L193",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 193
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L323",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 323
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L322",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 322
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L82",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 82
+        }
+      }
+    },
+    {
       "symbol": "XGameSaveEnumerateContainerInfo",
       "group": "Saved data",
       "project_count": 4,
@@ -3649,40 +3196,40 @@
       }
     },
     {
-      "symbol": "XSystemIsHandleValid",
+      "symbol": "XSystemGetConsoleId",
       "group": "System",
       "project_count": 4,
       "candidate_count": 2,
       "stub_count": 0,
       "sources": {
-        "ivall/xcl": {
+        "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L893",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 893
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L226",
+          "file": "src/xgameruntime_shim.cpp",
+          "line": 226
+        },
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L242",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 242
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L405",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L383",
           "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 405
+          "line": 383
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L426",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L424",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 426
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/system_interface.cpp#L45",
-          "file": "runtime/xgameruntime/system_interface.cpp",
-          "line": 45
+          "line": 424
         }
       }
     },
     {
-      "symbol": "XTaskQueueCreateComposite",
+      "symbol": "XAsyncCancel",
       "group": "Tasking & async",
       "project_count": 4,
       "candidate_count": 2,
@@ -3690,32 +3237,32 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L508",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 508
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L446",
+          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
+          "line": 446
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L514",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1134",
           "file": "src/shims/xgr_task_queue.cpp",
-          "line": 514
+          "line": 1134
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L72",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 72
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L386",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
+          "line": 386
         },
-        "LooperSalty/AnyXboxX": {
+        "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L46",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 46
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L237",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 237
         }
       }
     },
     {
-      "symbol": "XTaskQueueDuplicateHandle",
+      "symbol": "XAsyncRun",
       "group": "Tasking & async",
       "project_count": 4,
       "candidate_count": 2,
@@ -3723,357 +3270,27 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L523",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 523
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L462",
+          "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
+          "line": 462
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L549",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L1258",
           "file": "src/shims/xgr_task_queue.cpp",
-          "line": 549
+          "line": 1258
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L74",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 74
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_async.cpp#L387",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_async.cpp",
+          "line": 387
         },
-        "LooperSalty/AnyXboxX": {
+        "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L48",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 48
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueGetCurrentProcessTaskQueue",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L682",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 682
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L704",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 704
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L84",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 84
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L58",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 58
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueGetPort",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L499",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 499
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L534",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 534
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L73",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 73
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L47",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 47
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueRegisterMonitor",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L762",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 762
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L740",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 740
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L82",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 82
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L56",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 56
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueRegisterWaiter",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L725",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 725
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L769",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 769
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L79",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 79
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L53",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 53
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueSetCurrentProcessTaskQueue",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L698",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 698
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L720",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 720
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L85",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 85
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L59",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 59
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueSubmitCallback",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L548",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 548
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L607",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 607
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L77",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 77
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L51",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 51
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueSubmitDelayedCallback",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L559",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 559
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L612",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 612
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L78",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 78
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L52",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 52
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueTerminate",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L598",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 598
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L648",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 648
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L81",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 81
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L55",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 55
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueUnregisterMonitor",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L783",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 783
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L757",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 757
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L83",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 83
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L57",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 57
-        }
-      }
-    },
-    {
-      "symbol": "XTaskQueueUnregisterWaiter",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L752",
-          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
-          "line": 752
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L821",
-          "file": "src/shims/xgr_task_queue.cpp",
-          "line": 821
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L80",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 80
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L54",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 54
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L241",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 241
         }
       }
     },
@@ -4284,72 +3501,6 @@
           "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xmem/xmem.cpp#L916",
           "file": "src/shims/xmem/xmem.cpp",
           "line": 916
-        }
-      }
-    },
-    {
-      "symbol": "XDisplayAcquireTimeoutDeferral",
-      "group": "Other Xbox API",
-      "project_count": 4,
-      "candidate_count": 1,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L566",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 566
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L224",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 224
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/system_interface.cpp#L93",
-          "file": "runtime/xgameruntime/system_interface.cpp",
-          "line": 93
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1135",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 1135
-        }
-      }
-    },
-    {
-      "symbol": "XDisplayCloseTimeoutDeferralHandle",
-      "group": "Other Xbox API",
-      "project_count": 4,
-      "candidate_count": 1,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L566",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 566
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L225",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 225
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/system_interface.cpp#L98",
-          "file": "runtime/xgameruntime/system_interface.cpp",
-          "line": 98
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1139",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 1139
         }
       }
     },
@@ -4810,33 +3961,6 @@
       }
     },
     {
-      "symbol": "XGameRuntimeInitializeWithOptions",
-      "group": "Graphics",
-      "project_count": 3,
-      "candidate_count": 2,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L185",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 185
-        },
-        "Freminet/ScarlettX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L314",
-          "file": "src/shims/xgameruntime_shim.cpp",
-          "line": 314
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L25",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 25
-        }
-      }
-    },
-    {
       "symbol": "XPackageGetUserLocale",
       "group": "Packages",
       "project_count": 3,
@@ -4945,7 +4069,412 @@
       }
     },
     {
-      "symbol": "XThreadVerifyNotTimeSensitive",
+      "symbol": "XSystemGetAnalyticsInfo",
+      "group": "System",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L275",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 275
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L350",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 350
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L379",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 379
+        }
+      }
+    },
+    {
+      "symbol": "XSystemGetAppSpecificDeviceId",
+      "group": "System",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L1314",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 1314
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L372",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 372
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L425",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 425
+        }
+      }
+    },
+    {
+      "symbol": "XSystemGetXboxLiveSandboxId",
+      "group": "System",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L246",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 246
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L394",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 394
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L424",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 424
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueCreateComposite",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L508",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 508
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L514",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 514
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L72",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 72
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueDuplicateHandle",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L523",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 523
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L549",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 549
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L74",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 74
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueGetCurrentProcessTaskQueue",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L682",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 682
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L704",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 704
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L84",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 84
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueGetPort",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L499",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 499
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L534",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 534
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L73",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 73
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueRegisterMonitor",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L762",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 762
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L740",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 740
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L82",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 82
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueRegisterWaiter",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L725",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 725
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L769",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 769
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L79",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 79
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueSetCurrentProcessTaskQueue",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L698",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 698
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L720",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 720
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L85",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 85
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueSubmitCallback",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L548",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 548
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L607",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 607
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L77",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 77
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueSubmitDelayedCallback",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L559",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 559
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L612",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 612
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L78",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 78
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueTerminate",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L598",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 598
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L648",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 648
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L81",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 81
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueUnregisterMonitor",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L783",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 783
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L757",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 757
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L83",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 83
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueueUnregisterWaiter",
+      "group": "Tasking & async",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/taskqueue.rs#L752",
+          "file": "crates/xcl/src/hle/xgameruntime/taskqueue.rs",
+          "line": 752
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgr_task_queue.cpp#L821",
+          "file": "src/shims/xgr_task_queue.cpp",
+          "line": 821
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L80",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 80
+        }
+      }
+    },
+    {
+      "symbol": "XThreadAssertNotTimeSensitive",
       "group": "Threading",
       "project_count": 3,
       "candidate_count": 2,
@@ -4953,21 +4482,75 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L214",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L221",
           "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 214
+          "line": 221
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1303",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 1303
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L87",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L88",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 87
-        },
-        "LooperSalty/AnyXboxX": {
+          "line": 88
+        }
+      }
+    },
+    {
+      "symbol": "XThreadIsTimeSensitive",
+      "group": "Threading",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L26",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 26
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L210",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 210
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1294",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 1294
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L89",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 89
+        }
+      }
+    },
+    {
+      "symbol": "XThreadSetTimeSensitive",
+      "group": "Threading",
+      "project_count": 3,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L205",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 205
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L1298",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 1298
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L86",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 86
         }
       }
     },
@@ -5005,72 +4588,6 @@
       }
     },
     {
-      "symbol": "XGameInviteRegisterForEvent",
-      "group": "Graphics",
-      "project_count": 4,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L55",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 55
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L57",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 57
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L99",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 99
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1240",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 1240
-        }
-      }
-    },
-    {
-      "symbol": "XGameInviteUnregisterForEvent",
-      "group": "Graphics",
-      "project_count": 4,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L56",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 56
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L58",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 58
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L100",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 100
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1245",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 1245
-        }
-      }
-    },
-    {
       "symbol": "XInputGetState",
       "group": "Input",
       "project_count": 4,
@@ -5100,72 +4617,6 @@
           "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/gameinput/gameinput.cpp#L324",
           "file": "src/shims/gameinput/gameinput.cpp",
           "line": 324
-        }
-      }
-    },
-    {
-      "symbol": "XAppBroadcastGetStatus",
-      "group": "Other Xbox API",
-      "project_count": 4,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L197",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 197
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L209",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 209
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/tables.rs#L111",
-          "file": "crates/anyxboxx-xgameruntime/src/tables.rs",
-          "line": 111
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1473",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 1473
-        }
-      }
-    },
-    {
-      "symbol": "XDisplayTryEnableHdrMode",
-      "group": "Other Xbox API",
-      "project_count": 4,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L51",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 51
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L56",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 56
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/hdr_display.rs#L79",
-          "file": "crates/anyxboxx-xgameruntime/src/hdr_display.rs",
-          "line": 79
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1132",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 1132
         }
       }
     },
@@ -6028,39 +5479,6 @@
       }
     },
     {
-      "symbol": "XSystemAnalyticsInfo",
-      "group": "System",
-      "project_count": 4,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L260",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 260
-        },
-        "Freminet/ScarlettX": {
-          "status": "reference",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/include/scarlettx/gdk/xgameruntime_abi.h#L237",
-          "file": "include/scarlettx/gdk/xgameruntime_abi.h",
-          "line": 237
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/system_interface.cpp#L56",
-          "file": "runtime/xgameruntime/system_interface.cpp",
-          "line": 56
-        },
-        "jadeowaowa/scarlett-layer": {
-          "status": "reference",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/api_broker.cpp#L205",
-          "file": "src/shims/xgameruntime/api_broker.cpp",
-          "line": 205
-        }
-      }
-    },
-    {
       "symbol": "XAsyncCompletionRoutine",
       "group": "Tasking & async",
       "project_count": 4,
@@ -6090,39 +5508,6 @@
           "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/gdk_types.hpp#L42",
           "file": "src/shims/xgameruntime/gdk_types.hpp",
           "line": 42
-        }
-      }
-    },
-    {
-      "symbol": "XAsyncProvider",
-      "group": "Tasking & async",
-      "project_count": 4,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1044",
-          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
-          "line": 1044
-        },
-        "Freminet/ScarlettX": {
-          "status": "reference",
-          "source": "https://github.com/Freminet/ScarlettX/blob/main/include/scarlettx/gdk/xgameruntime_abi.h#L200",
-          "file": "include/scarlettx/gdk/xgameruntime_abi.h",
-          "line": 200
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/task_queue_interface.cpp#L10",
-          "file": "runtime/xgameruntime/task_queue_interface.cpp",
-          "line": 10
-        },
-        "californiaAlmonds/OpenScarlett": {
-          "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L202",
-          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
-          "line": 202
         }
       }
     },
@@ -6448,7 +5833,7 @@
       }
     },
     {
-      "symbol": "XSystemAllowFullDownloadBandwidth",
+      "symbol": "XSystemIsHandleValid",
       "group": "System",
       "project_count": 3,
       "candidate_count": 1,
@@ -6459,45 +5844,18 @@
           "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L893",
           "file": "crates/xcl/src/hle/xgameruntime/api.rs",
           "line": 893
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L405",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 405
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
           "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L426",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
           "line": 426
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/system_interface.cpp#L46",
-          "file": "runtime/xgameruntime/system_interface.cpp",
-          "line": 46
-        }
-      }
-    },
-    {
-      "symbol": "XSystemHandleTrack",
-      "group": "System",
-      "project_count": 3,
-      "candidate_count": 1,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L893",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 893
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L425",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 425
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "definition_candidate",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/system_interface.cpp#L44",
-          "file": "runtime/xgameruntime/system_interface.cpp",
-          "line": 44
         }
       }
     },
@@ -6552,6 +5910,27 @@
           "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_user.rs#L491",
           "file": "crates/compat/compat-common/src/gdk_user.rs",
           "line": 491
+        }
+      }
+    },
+    {
+      "symbol": "XGameRuntimeInitializeWithOptions",
+      "group": "Graphics",
+      "project_count": 2,
+      "candidate_count": 2,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L185",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 185
+        },
+        "Freminet/ScarlettX": {
+          "status": "definition_candidate",
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/src/shims/xgameruntime_shim.cpp#L314",
+          "file": "src/shims/xgameruntime_shim.cpp",
+          "line": 314
         }
       }
     },
@@ -6715,7 +6094,7 @@
       }
     },
     {
-      "symbol": "XGameActivationAcceptPendingInvite",
+      "symbol": "XGameInviteRegisterForEvent",
       "group": "Graphics",
       "project_count": 3,
       "candidate_count": 0,
@@ -6723,26 +6102,26 @@
       "sources": {
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L291",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L55",
           "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 291
+          "line": 55
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L321",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L57",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 321
+          "line": 57
         },
-        "LooperSalty/AnyXboxX": {
+        "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L114",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 114
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1240",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 1240
         }
       }
     },
     {
-      "symbol": "XGameActivationRegisterForEvent",
+      "symbol": "XGameInviteUnregisterForEvent",
       "group": "Graphics",
       "project_count": 3,
       "candidate_count": 0,
@@ -6750,183 +6129,21 @@
       "sources": {
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L289",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L56",
           "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 289
+          "line": 56
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L319",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L58",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 319
+          "line": 58
         },
-        "LooperSalty/AnyXboxX": {
+        "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L112",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 112
-        }
-      }
-    },
-    {
-      "symbol": "XGameActivationUnregisterForEvent",
-      "group": "Graphics",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L290",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 290
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L320",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 320
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L113",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 113
-        }
-      }
-    },
-    {
-      "symbol": "XGameInviteAcceptPendingInvite",
-      "group": "Graphics",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L54",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 54
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L61",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 61
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L108",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 108
-        }
-      }
-    },
-    {
-      "symbol": "XGameInviteRegisterForPendingEvent",
-      "group": "Graphics",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L52",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 52
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L59",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 59
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L106",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 106
-        }
-      }
-    },
-    {
-      "symbol": "XGameInviteUnregisterForPendingEvent",
-      "group": "Graphics",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L53",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 53
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L60",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 60
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L107",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 107
-        }
-      }
-    },
-    {
-      "symbol": "XGameProtocolRegisterForActivation",
-      "group": "Graphics",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L296",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 296
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L325",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 325
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L118",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 118
-        }
-      }
-    },
-    {
-      "symbol": "XGameProtocolUnregisterForActivation",
-      "group": "Graphics",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L297",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 297
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L326",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 326
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/runtime/xgameruntime/event_interface.cpp#L119",
-          "file": "runtime/xgameruntime/event_interface.cpp",
-          "line": 119
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1245",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 1245
         }
       }
     },
@@ -6954,6 +6171,33 @@
           "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/gameinput/gameinput.cpp#L142",
           "file": "src/shims/gameinput/gameinput.cpp",
           "line": 142
+        }
+      }
+    },
+    {
+      "symbol": "XAppBroadcastGetStatus",
+      "group": "Other Xbox API",
+      "project_count": 3,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L197",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 197
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L209",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 209
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1473",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 1473
         }
       }
     },
@@ -7579,6 +6823,87 @@
       }
     },
     {
+      "symbol": "XDisplayAcquireTimeoutDeferral",
+      "group": "Other Xbox API",
+      "project_count": 3,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L566",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 566
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L224",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 224
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1135",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 1135
+        }
+      }
+    },
+    {
+      "symbol": "XDisplayCloseTimeoutDeferralHandle",
+      "group": "Other Xbox API",
+      "project_count": 3,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L566",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 566
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L225",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 225
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1139",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 1139
+        }
+      }
+    },
+    {
+      "symbol": "XDisplayTryEnableHdrMode",
+      "group": "Other Xbox API",
+      "project_count": 3,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L51",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 51
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L56",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 56
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L1132",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 1132
+        }
+      }
+    },
+    {
       "symbol": "XPackageMountWithUiAsync",
       "group": "Packages",
       "project_count": 3,
@@ -7629,87 +6954,6 @@
           "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L375",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
           "line": 375
-        }
-      }
-    },
-    {
-      "symbol": "XPackageUninstallChunks",
-      "group": "Packages",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L879",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 879
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L360",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 360
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/package.rs#L124",
-          "file": "crates/anyxboxx-xgameruntime/src/package.rs",
-          "line": 124
-        }
-      }
-    },
-    {
-      "symbol": "XPackageUninstallPackage",
-      "group": "Packages",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L387",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 387
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L373",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 373
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/package.rs#L138",
-          "file": "crates/anyxboxx-xgameruntime/src/package.rs",
-          "line": 138
-        }
-      }
-    },
-    {
-      "symbol": "XPackageUninstallUWPInstance",
-      "group": "Packages",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "ivall/xcl": {
-          "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L339",
-          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
-          "line": 339
-        },
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L371",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
-          "line": 371
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-xgameruntime/src/package.rs#L131",
-          "file": "crates/anyxboxx-xgameruntime/src/package.rs",
-          "line": 131
         }
       }
     },
@@ -7822,33 +7066,6 @@
       }
     },
     {
-      "symbol": "XStoreQuery",
-      "group": "Store & licensing",
-      "project_count": 3,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "omonkeyz/xbox-emulator": {
-          "status": "reference",
-          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_store.rs#L59",
-          "file": "crates/compat/compat-common/src/gdk_store.rs",
-          "line": 59
-        },
-        "drycheetah84/TomBox": {
-          "status": "reference",
-          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_store.rs#L73",
-          "file": "crates/compat/compat-common/src/gdk_store.rs",
-          "line": 73
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-report/src/gdk.rs#L258",
-          "file": "crates/anyxboxx-report/src/gdk.rs",
-          "line": 258
-        }
-      }
-    },
-    {
       "symbol": "XStoreQueryPackageIdentifier",
       "group": "Store & licensing",
       "project_count": 3,
@@ -7876,56 +7093,56 @@
       }
     },
     {
-      "symbol": "XSystemDeviceType",
+      "symbol": "XSystemAnalyticsInfo",
       "group": "System",
       "project_count": 3,
       "candidate_count": 0,
       "stub_count": 0,
       "sources": {
-        "R0Y00/Xbox2Windows": {
+        "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L135",
-          "file": "src/xgameruntime_shim.cpp",
-          "line": 135
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L260",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 260
         },
-        "LooperSalty/AnyXboxX": {
+        "Freminet/ScarlettX": {
           "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L9",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 9
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/include/scarlettx/gdk/xgameruntime_abi.h#L237",
+          "file": "include/scarlettx/gdk/xgameruntime_abi.h",
+          "line": 237
         },
         "jadeowaowa/scarlett-layer": {
           "status": "reference",
-          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/gdk_types.hpp#L14",
-          "file": "src/shims/xgameruntime/gdk_types.hpp",
-          "line": 14
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/api_broker.cpp#L205",
+          "file": "src/shims/xgameruntime/api_broker.cpp",
+          "line": 205
         }
       }
     },
     {
-      "symbol": "XTaskQueue",
+      "symbol": "XAsyncProvider",
       "group": "Tasking & async",
       "project_count": 3,
       "candidate_count": 0,
       "stub_count": 0,
       "sources": {
-        "R0Y00/Xbox2Windows": {
-          "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L231",
-          "file": "src/xgameruntime_shim.cpp",
-          "line": 231
-        },
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L142",
-          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 142
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L1044",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 1044
         },
-        "LooperSalty/AnyXboxX": {
+        "Freminet/ScarlettX": {
           "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/PrototypeScarlett/emu/hle/gdk.py#L109",
-          "file": "PrototypeScarlett/emu/hle/gdk.py",
-          "line": 109
+          "source": "https://github.com/Freminet/ScarlettX/blob/main/include/scarlettx/gdk/xgameruntime_abi.h#L200",
+          "file": "include/scarlettx/gdk/xgameruntime_abi.h",
+          "line": 200
+        },
+        "californiaAlmonds/OpenScarlett": {
+          "status": "reference",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L202",
+          "file": "include/openscarlett/gdk/xgameruntime_abi.h",
+          "line": 202
         }
       }
     },
@@ -8806,6 +8023,27 @@
       }
     },
     {
+      "symbol": "XThreadVerifyNotTimeSensitive",
+      "group": "Threading",
+      "project_count": 2,
+      "candidate_count": 1,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "definition_candidate",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/mod.rs#L214",
+          "file": "crates/xcl/src/hle/xgameruntime/mod.rs",
+          "line": 214
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L87",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 87
+        }
+      }
+    },
+    {
       "symbol": "XUserFindControllerForUserWithUiAsync",
       "group": "Users & identity",
       "project_count": 2,
@@ -9184,6 +8422,69 @@
       }
     },
     {
+      "symbol": "XGameActivationAcceptPendingInvite",
+      "group": "Graphics",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L291",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 291
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L321",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 321
+        }
+      }
+    },
+    {
+      "symbol": "XGameActivationRegisterForEvent",
+      "group": "Graphics",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L289",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 289
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L319",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 319
+        }
+      }
+    },
+    {
+      "symbol": "XGameActivationUnregisterForEvent",
+      "group": "Graphics",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L290",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 290
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L320",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 320
+        }
+      }
+    },
+    {
       "symbol": "XGameEvent",
       "group": "Graphics",
       "project_count": 2,
@@ -9222,6 +8523,111 @@
           "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L448",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
           "line": 448
+        }
+      }
+    },
+    {
+      "symbol": "XGameInviteAcceptPendingInvite",
+      "group": "Graphics",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L54",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 54
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L61",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 61
+        }
+      }
+    },
+    {
+      "symbol": "XGameInviteRegisterForPendingEvent",
+      "group": "Graphics",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L52",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 52
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L59",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 59
+        }
+      }
+    },
+    {
+      "symbol": "XGameInviteUnregisterForPendingEvent",
+      "group": "Graphics",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L53",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 53
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L60",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 60
+        }
+      }
+    },
+    {
+      "symbol": "XGameProtocolRegisterForActivation",
+      "group": "Graphics",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L296",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 296
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L325",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 325
+        }
+      }
+    },
+    {
+      "symbol": "XGameProtocolUnregisterForActivation",
+      "group": "Graphics",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L297",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 297
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L326",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 326
         }
       }
     },
@@ -10293,27 +9699,6 @@
           "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L414",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
           "line": 414
-        }
-      }
-    },
-    {
-      "symbol": "XGameUiShow",
-      "group": "Graphics",
-      "project_count": 2,
-      "candidate_count": 0,
-      "stub_count": 0,
-      "sources": {
-        "sammwyy/xvalkyrie": {
-          "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_ui.cpp#L26",
-          "file": "src/runtime/libs/xgameruntime/xgameruntime_ui.cpp",
-          "line": 26
-        },
-        "LooperSalty/AnyXboxX": {
-          "status": "reference",
-          "source": "https://github.com/LooperSalty/AnyXboxX/blob/main/crates/anyxboxx-report/src/gdk.rs#L240",
-          "file": "crates/anyxboxx-report/src/gdk.rs",
-          "line": 240
         }
       }
     },
@@ -12901,6 +12286,69 @@
       }
     },
     {
+      "symbol": "XPackageUninstallChunks",
+      "group": "Packages",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L879",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 879
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L360",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 360
+        }
+      }
+    },
+    {
+      "symbol": "XPackageUninstallPackage",
+      "group": "Packages",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L387",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 387
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L373",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 373
+        }
+      }
+    },
+    {
+      "symbol": "XPackageUninstallUWPInstance",
+      "group": "Packages",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/gdk_table.rs#L339",
+          "file": "crates/xcl/src/hle/xgameruntime/gdk_table.rs",
+          "line": 339
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L371",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 371
+        }
+      }
+    },
+    {
       "symbol": "XPackageUnregisterPackageInstalled",
       "group": "Packages",
       "project_count": 2,
@@ -13485,6 +12933,27 @@
           "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L147",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
           "line": 147
+        }
+      }
+    },
+    {
+      "symbol": "XStoreQuery",
+      "group": "Store & licensing",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "omonkeyz/xbox-emulator": {
+          "status": "reference",
+          "source": "https://github.com/omonkeyz/xbox-emulator/blob/main/crates/compat/compat-common/src/gdk_store.rs#L59",
+          "file": "crates/compat/compat-common/src/gdk_store.rs",
+          "line": 59
+        },
+        "drycheetah84/TomBox": {
+          "status": "reference",
+          "source": "https://github.com/drycheetah84/TomBox/blob/master/crates/compat/compat-common/src/gdk_store.rs#L73",
+          "file": "crates/compat/compat-common/src/gdk_store.rs",
+          "line": 73
         }
       }
     },
@@ -14140,6 +13609,27 @@
       }
     },
     {
+      "symbol": "XSystemAllowFullDownloadBandwidth",
+      "group": "System",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L893",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 893
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L426",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 426
+        }
+      }
+    },
+    {
       "symbol": "XSystemAnalytics",
       "group": "System",
       "project_count": 2,
@@ -14157,6 +13647,48 @@
           "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L520",
           "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
           "line": 520
+        }
+      }
+    },
+    {
+      "symbol": "XSystemDeviceType",
+      "group": "System",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L135",
+          "file": "src/xgameruntime_shim.cpp",
+          "line": 135
+        },
+        "jadeowaowa/scarlett-layer": {
+          "status": "reference",
+          "source": "https://github.com/jadeowaowa/scarlett-layer/blob/main/src/shims/xgameruntime/gdk_types.hpp#L14",
+          "file": "src/shims/xgameruntime/gdk_types.hpp",
+          "line": 14
+        }
+      }
+    },
+    {
+      "symbol": "XSystemHandleTrack",
+      "group": "System",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L893",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 893
+        },
+        "sammwyy/xvalkyrie": {
+          "status": "reference",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xgameruntime/xgameruntime_slots.cpp#L425",
+          "file": "src/runtime/libs/xgameruntime/xgameruntime_slots.cpp",
+          "line": 425
         }
       }
     },
@@ -14283,6 +13815,27 @@
           "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gdk/xgameruntime_abi.h#L190",
           "file": "include/openscarlett/gdk/xgameruntime_abi.h",
           "line": 190
+        }
+      }
+    },
+    {
+      "symbol": "XTaskQueue",
+      "group": "Tasking & async",
+      "project_count": 2,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "R0Y00/Xbox2Windows": {
+          "status": "reference",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xgameruntime_shim.cpp#L231",
+          "file": "src/xgameruntime_shim.cpp",
+          "line": 231
+        },
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L142",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 142
         }
       }
     },
@@ -17081,7 +16634,22 @@
           "line": 92
         }
       }
+    },
+    {
+      "symbol": "XGAME_V1_IID",
+      "group": "Graphics",
+      "project_count": 1,
+      "candidate_count": 0,
+      "stub_count": 0,
+      "sources": {
+        "ivall/xcl": {
+          "status": "reference",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L80",
+          "file": "crates/xcl/src/hle/xgameruntime/api.rs",
+          "line": 80
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-01T02:30:31Z"
+  "generated_at": "2026-12-02T02:57:50Z"
 }

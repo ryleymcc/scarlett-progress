@@ -351,7 +351,7 @@
         {
           "repo": "brcly/TuxBox",
           "name": "TuxBox",
-          "matching_files": 23,
+          "matching_files": 24,
           "examples": [
             "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/memory_scope.py",
             "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/memory_config_guest.cpp",
@@ -905,7 +905,7 @@
         {
           "repo": "R0Y00/Xbox2Windows",
           "name": "Xbox2Windows",
-          "matching_files": 6,
+          "matching_files": 7,
           "examples": [
             "https://github.com/R0Y00/Xbox2Windows/blob/main/src/d3d12_xs_iids.cpp",
             "https://github.com/R0Y00/Xbox2Windows/blob/main/src/d3d12_xs_range.cpp",
@@ -984,7 +984,7 @@
         {
           "repo": "brcly/TuxBox",
           "name": "TuxBox",
-          "matching_files": 226,
+          "matching_files": 239,
           "examples": [
             "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/d3d12_status.py",
             "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/address_uav.hlsl",
@@ -1122,7 +1122,7 @@
         {
           "repo": "brcly/TuxBox",
           "name": "TuxBox",
-          "matching_files": 250,
+          "matching_files": 257,
           "examples": [
             "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/dxil_store.py",
             "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/shader_blob.py",
@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-01T02:30:31Z",
+  "generated_at": "2026-12-02T02:57:50Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1568,55 +1568,55 @@
       "branch_scanned": "main",
       "description_upstream": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
       "archived": false,
-      "stars": 2083,
+      "stars": 2091,
       "forks": 248,
-      "open_prs": 125,
-      "open_issues_estimate": 127,
+      "open_prs": 155,
+      "open_issues_estimate": 131,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 1000,
       "commits_30d_capped": true,
-      "last_commit_at": "2026-12-01T01:25:37Z",
-      "last_commit_sha": "1a9ccbc4e2554aac099815a8f079fe4cfe0fc991",
-      "last_push_at": "2026-12-01T01:25:37Z",
-      "new_commits_since_scan": 227,
+      "last_commit_at": "2026-12-02T02:51:24Z",
+      "last_commit_sha": "2b870868bdcd8305e39c4a80775d02b9edc92bc5",
+      "last_push_at": "2026-12-02T02:51:24Z",
+      "new_commits_since_scan": 216,
       "latest_release": {
         "tag": "gpu-check-v0.1.0",
         "url": "https://github.com/R0Y00/Xbox2Windows/releases/tag/gpu-check-v0.1.0"
       },
       "recent_commits": [
         {
-          "sha": "1a9ccbc4e2554aac099815a8f079fe4cfe0fc991",
-          "message": "Merge pull request #3677 from Not-Saii/claude/xbox2windows-issue-3676-df1c44",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/1a9ccbc4e2554aac099815a8f079fe4cfe0fc991",
-          "date": "2026-12-01T01:25:37Z"
+          "sha": "2b870868bdcd8305e39c4a80775d02b9edc92bc5",
+          "message": "Merge pull request #3719 from timbot103/shader/mesh-heap-slot-masked-root-provenance",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/2b870868bdcd8305e39c4a80775d02b9edc92bc5",
+          "date": "2026-12-02T02:51:24Z"
         },
         {
-          "sha": "da804b9ccae433b58e256a8aa585268bfca07c17",
-          "message": "Merge pull request #3680 from timbot103/docs-gpu-retest-links",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/da804b9ccae433b58e256a8aa585268bfca07c17",
-          "date": "2026-12-01T01:18:50Z"
+          "sha": "5416e2871b157f590a2fedcaf7b1654656dd4469",
+          "message": "Merge pull request #3817 from R0Y00/codex/coverage-only-startup-ci-guard",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/5416e2871b157f590a2fedcaf7b1654656dd4469",
+          "date": "2026-12-02T02:51:00Z"
         },
         {
-          "sha": "fc1d7dd6bc4ab0637854d19b15ac0db42f1ed54e",
-          "message": "Merge pull request #3679 from timbot103/tooling-parallel-arg-labels",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/fc1d7dd6bc4ab0637854d19b15ac0db42f1ed54e",
-          "date": "2026-12-01T01:18:43Z"
+          "sha": "4e2758ca14c83e5f47e0eedc84b00e30b6523e22",
+          "message": "Keep the startup stubs CI guard compatible with coverage-only runs",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/4e2758ca14c83e5f47e0eedc84b00e30b6523e22",
+          "date": "2026-12-02T02:41:06Z"
         },
         {
-          "sha": "e8179e280b761c709df36432e9cac5a331c7d080",
-          "message": "Merge pull request #3645 from mumba17/shader/mesh-saveexec-skip",
-          "url": "https://github.com/R0Y00/Xbox2Windows/commit/e8179e280b761c709df36432e9cac5a331c7d080",
-          "date": "2026-12-01T01:17:51Z"
+          "sha": "7069dfea8c2239b5d89c8621e175a04c9c48fff8",
+          "message": "Merge pull request #3779 from R0D4X/runtime/native-compute-sampler-heap",
+          "url": "https://github.com/R0Y00/Xbox2Windows/commit/7069dfea8c2239b5d89c8621e175a04c9c48fff8",
+          "date": "2026-12-02T02:39:17Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
         "inventory": {
           "status": "ok",
           "truncated": false,
-          "source_files": 365,
+          "source_files": 367,
           "features": [
             {
               "id": "memory_management",
@@ -1664,7 +1664,7 @@
             },
             {
               "id": "d3d12",
-              "matching_files": 6,
+              "matching_files": 7,
               "examples": [
                 "https://github.com/R0Y00/Xbox2Windows/blob/main/src/d3d12_xs_iids.cpp",
                 "https://github.com/R0Y00/Xbox2Windows/blob/main/src/d3d12_xs_range.cpp",
@@ -1734,7 +1734,7 @@
       "api_scan": {
         "status": "partial",
         "files_scanned": 48,
-        "candidate_files": 358,
+        "candidate_files": 360,
         "files_failed": 0,
         "truncated_tree": false,
         "limited": true,
@@ -1756,45 +1756,45 @@
       "branch_scanned": "main",
       "description_upstream": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
       "archived": false,
-      "stars": 8934,
-      "forks": 1250,
+      "stars": 8969,
+      "forks": 1239,
       "open_prs": null,
       "open_issues_estimate": null,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 1000,
       "commits_30d_capped": true,
-      "last_commit_at": "2026-11-30T23:17:41Z",
-      "last_commit_sha": "d0832e614fa7d6ae027bb4feb27ccb9121f54a8f",
-      "last_push_at": "2026-12-01T02:30:09Z",
-      "new_commits_since_scan": 19,
+      "last_commit_at": "2026-12-01T22:07:17Z",
+      "last_commit_sha": "1c8b551475e1e7bfe48f94448492a4c3544a2e0f",
+      "last_push_at": "2026-12-02T02:56:52Z",
+      "new_commits_since_scan": 28,
       "latest_release": null,
       "recent_commits": [
         {
-          "sha": "d0832e614fa7d6ae027bb4feb27ccb9121f54a8f",
-          "message": "D3D12.X: XCL_DUMP_ON=<file> dumps the next frames each time the file appears (#3458)",
-          "url": "https://github.com/xcl-dev/xcl/commit/d0832e614fa7d6ae027bb4feb27ccb9121f54a8f",
-          "date": "2026-11-30T23:17:41Z"
+          "sha": "1c8b551475e1e7bfe48f94448492a4c3544a2e0f",
+          "message": "Merge pull request #3607 from Foniass/ready/3368",
+          "url": "https://github.com/xcl-dev/xcl/commit/1c8b551475e1e7bfe48f94448492a4c3544a2e0f",
+          "date": "2026-12-01T22:07:17Z"
         },
         {
-          "sha": "86e86fcb33f94fa5d0c809d9b50af7b84bf49cce",
-          "message": "Merge pull request #3485 from Foniass/discord-mirror",
-          "url": "https://github.com/xcl-dev/xcl/commit/86e86fcb33f94fa5d0c809d9b50af7b84bf49cce",
-          "date": "2026-11-30T20:58:04Z"
+          "sha": "5ed2c33a44a87e5c2c5a4d963fcaac63b5a8af71",
+          "message": "Merge pull request #3608 from Foniass/ready/608",
+          "url": "https://github.com/xcl-dev/xcl/commit/5ed2c33a44a87e5c2c5a4d963fcaac63b5a8af71",
+          "date": "2026-12-01T22:07:09Z"
         },
         {
-          "sha": "ff0c364b3de011c13ed45865480c21918a79ec89",
-          "message": "Merge pull request #1230 from rison1337/codex/smem-component-alignment",
-          "url": "https://github.com/xcl-dev/xcl/commit/ff0c364b3de011c13ed45865480c21918a79ec89",
-          "date": "2026-11-30T18:43:48Z"
+          "sha": "ffcd8b29dac2e20bc9e11acf51fe0d327010232d",
+          "message": "Merge pull request #3493 from Pipodi/test-pso-no-fake-pipeline",
+          "url": "https://github.com/xcl-dev/xcl/commit/ffcd8b29dac2e20bc9e11acf51fe0d327010232d",
+          "date": "2026-12-01T22:07:03Z"
         },
         {
-          "sha": "579efb722937154bffe7674c16a002f9fa72dc93",
-          "message": "Merge pull request #1194 from b3IKK/recomp/image-store-d16-sint",
-          "url": "https://github.com/xcl-dev/xcl/commit/579efb722937154bffe7674c16a002f9fa72dc93",
-          "date": "2026-11-30T18:43:25Z"
+          "sha": "e572f89c2dc457c221f9fe405f339eb99fea487a",
+          "message": "Merge pull request #3600 from Foniass/fix/recomp-ps32-export-clamp",
+          "url": "https://github.com/xcl-dev/xcl/commit/e572f89c2dc457c221f9fe405f339eb99fea487a",
+          "date": "2026-12-01T22:06:58Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -1923,8 +1923,8 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1840,
-      "forks": 121,
+      "stars": 1845,
+      "forks": 120,
       "open_prs": 25,
       "open_issues_estimate": 29,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
@@ -1961,7 +1961,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2135,7 +2135,7 @@
       "branch_scanned": "master",
       "description_upstream": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly",
       "archived": false,
-      "stars": 99,
+      "stars": 100,
       "forks": 12,
       "open_prs": 1,
       "open_issues_estimate": 3,
@@ -2173,7 +2173,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2254,7 +2254,7 @@
       "branch_scanned": "main",
       "description_upstream": "Experimental, clean-room Xbox Series X|S (Scarlett) HLE and compatibility layer for Windows x64.",
       "archived": false,
-      "stars": 267,
+      "stars": 271,
       "forks": 26,
       "open_prs": 34,
       "open_issues_estimate": 4,
@@ -2292,7 +2292,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2426,12 +2426,12 @@
       "branch_scanned": "main",
       "description_upstream": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux",
       "archived": false,
-      "stars": 247,
+      "stars": 250,
       "forks": 15,
       "open_prs": 4,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 450,
+      "commits_30d": 445,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-30T01:48:00Z",
       "last_commit_sha": "1e59305492559c2cfa0a2212fc944ff18b329550",
@@ -2467,7 +2467,7 @@
           "date": "2026-11-30T01:30:09Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2624,7 +2624,7 @@
         }
       ],
       "last_successful_scan": "2026-12-01T02:30:31Z",
-      "scan_error": null,
+      "scan_error": "GitHub API HTTP 451 for /repos/LooperSalty/AnyXboxX",
       "coverage": {
         "catalog_total": 20,
         "inventory": {
@@ -2729,14 +2729,10 @@
         "metric_forecasts": {}
       },
       "api_scan": {
-        "status": "partial",
-        "files_scanned": 48,
-        "candidate_files": 358,
-        "files_failed": 0,
-        "truncated_tree": false,
-        "limited": true,
-        "note": "Bounded static scan. Definitions are syntactic candidates, not proven implementations. Unseen means not detected in sampled files.",
-        "symbols_found": 74
+        "status": "stale",
+        "files_scanned": 0,
+        "error": "Upstream metadata scan failed",
+        "symbols_found": 0
       }
     },
     {
@@ -2753,7 +2749,7 @@
       "branch_scanned": "main",
       "description_upstream": "Open-source MIT C++20 Xbox Series X|S (Scarlett) translation layer for Windows 10/11 — D3D12, Vulkan 1.4, RDNA2 shader lifting, GDK shims, and real-binary telemetry",
       "archived": false,
-      "stars": 107,
+      "stars": 109,
       "forks": 17,
       "open_prs": 2,
       "open_issues_estimate": 16,
@@ -2794,7 +2790,7 @@
           "date": "2026-11-26T13:03:04Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2946,52 +2942,52 @@
       "branch_scanned": "main",
       "description_upstream": "Open-source Xbox Series X|S runtime and RDNA 2 shader translator for running unpacked console titles on Linux (via Proton) and Windows.",
       "archived": false,
-      "stars": 416,
-      "forks": 60,
-      "open_prs": 30,
-      "open_issues_estimate": 18,
+      "stars": 422,
+      "forks": 61,
+      "open_prs": 12,
+      "open_issues_estimate": 19,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 1000,
       "commits_30d_capped": true,
-      "last_commit_at": "2026-12-01T02:12:12Z",
-      "last_commit_sha": "b3873ec41c17f78c8d799a048f7b57ce882adb9a",
-      "last_push_at": "2026-12-01T02:12:13Z",
-      "new_commits_since_scan": 55,
+      "last_commit_at": "2026-12-01T23:48:47Z",
+      "last_commit_sha": "ca7d1bc926e95442b4ac9d882d845fe111f88fc6",
+      "last_push_at": "2026-12-01T23:48:47Z",
+      "new_commits_since_scan": 74,
       "latest_release": null,
       "recent_commits": [
         {
-          "sha": "b3873ec41c17f78c8d799a048f7b57ce882adb9a",
-          "message": "README: list where TuxBox runs, by system and graphics card",
-          "url": "https://github.com/brcly/TuxBox/commit/b3873ec41c17f78c8d799a048f7b57ce882adb9a",
-          "date": "2026-12-01T02:12:12Z"
+          "sha": "ca7d1bc926e95442b4ac9d882d845fe111f88fc6",
+          "message": "xshader: write the cube helpers only into programs that call them (#645)",
+          "url": "https://github.com/brcly/TuxBox/commit/ca7d1bc926e95442b4ac9d882d845fe111f88fc6",
+          "date": "2026-12-01T23:48:47Z"
         },
         {
-          "sha": "b3c138126d71ec5a3477b386ad33166bfe3a2019",
-          "message": "Replay pipeline records without the rectangle geometry's stale address",
-          "url": "https://github.com/brcly/TuxBox/commit/b3c138126d71ec5a3477b386ad33166bfe3a2019",
-          "date": "2026-12-01T01:56:14Z"
+          "sha": "066b6bbeebabb246a109a2489b77817c73750e7f",
+          "message": "d3d12: log placed texture drops with their time on the performance counter (#639)",
+          "url": "https://github.com/brcly/TuxBox/commit/066b6bbeebabb246a109a2489b77817c73750e7f",
+          "date": "2026-12-01T23:35:46Z"
         },
         {
-          "sha": "0990943d81b1750ec74e4c295a4cf5aa11d41f9e",
-          "message": "d3d12: find resident descriptor tables and publish writes under a read lock",
-          "url": "https://github.com/brcly/TuxBox/commit/0990943d81b1750ec74e4c295a4cf5aa11d41f9e",
-          "date": "2026-12-01T01:25:40Z"
+          "sha": "4c744691584d0e5d4053b7c699378743a4e32325",
+          "message": "d3d12: make a list hold the console structure buffer it binds (#644)",
+          "url": "https://github.com/brcly/TuxBox/commit/4c744691584d0e5d4053b7c699378743a4e32325",
+          "date": "2026-12-01T23:35:36Z"
         },
         {
-          "sha": "a4eeeac994001ccc4462cc59406bc8c0ee4b4622",
-          "message": "xshader: structure interleaved loops in programs kept in lockstep",
-          "url": "https://github.com/brcly/TuxBox/commit/a4eeeac994001ccc4462cc59406bc8c0ee4b4622",
-          "date": "2026-12-01T00:38:09Z"
+          "sha": "52f2c86ab74706b532ee46631205a0856f31261c",
+          "message": "prep: replay recorded pipelines with the launch's constant-buffer settings",
+          "url": "https://github.com/brcly/TuxBox/commit/52f2c86ab74706b532ee46631205a0856f31261c",
+          "date": "2026-12-01T23:31:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
         "inventory": {
           "status": "ok",
           "truncated": false,
-          "source_files": 1007,
+          "source_files": 1034,
           "features": [
             {
               "id": "executable_loader",
@@ -3002,7 +2998,7 @@
             },
             {
               "id": "memory_management",
-              "matching_files": 23,
+              "matching_files": 24,
               "examples": [
                 "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/memory_scope.py",
                 "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/memory_config_guest.cpp",
@@ -3034,7 +3030,7 @@
             },
             {
               "id": "d3d12",
-              "matching_files": 226,
+              "matching_files": 239,
               "examples": [
                 "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/d3d12_status.py",
                 "https://github.com/brcly/TuxBox/blob/main/runtime/d3d12/address_uav.hlsl",
@@ -3043,7 +3039,7 @@
             },
             {
               "id": "shaders",
-              "matching_files": 250,
+              "matching_files": 257,
               "examples": [
                 "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/dxil_store.py",
                 "https://github.com/brcly/TuxBox/blob/main/project_tuxbox/shader_blob.py",
@@ -3085,7 +3081,7 @@
       "api_scan": {
         "status": "partial",
         "files_scanned": 48,
-        "candidate_files": 953,
+        "candidate_files": 980,
         "files_failed": 0,
         "truncated_tree": false,
         "limited": true,
@@ -3107,7 +3103,7 @@
       "branch_scanned": "main",
       "description_upstream": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables",
       "archived": false,
-      "stars": 46,
+      "stars": 47,
       "forks": 3,
       "open_prs": 2,
       "open_issues_estimate": 0,
@@ -3145,7 +3141,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3260,7 +3256,7 @@
           "date": "2026-11-21T18:22:40Z"
         }
       ],
-      "last_successful_scan": "2026-12-01T02:30:31Z",
+      "last_successful_scan": "2026-12-02T02:57:50Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
