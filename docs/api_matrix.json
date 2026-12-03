@@ -102,9 +102,9 @@
         },
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L924",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L930",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 924
+          "line": 930
         },
         "brcly/TuxBox": {
           "status": "reference",
@@ -192,9 +192,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L709",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L768",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 709
+          "line": 768
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -453,9 +453,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L1088",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L1107",
           "file": "src/xmem_mapped_pages.cpp",
-          "line": 1088
+          "line": 1107
         },
         "drycheetah84/TomBox": {
           "status": "definition_candidate",
@@ -477,9 +477,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L77",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L82",
           "file": "runtime/xmem/xmem.h",
-          "line": 77
+          "line": 82
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -618,9 +618,9 @@
         },
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1054",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1931",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1054
+          "line": 1931
         },
         "brcly/TuxBox": {
           "status": "definition_candidate",
@@ -651,9 +651,9 @@
         },
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/gameinput.rs#L1186",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/gameinput.rs#L1212",
           "file": "crates/xcl/src/hle/gameinput.rs",
-          "line": 1186
+          "line": 1212
         },
         "omonkeyz/xbox-emulator": {
           "status": "reference",
@@ -696,9 +696,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L713",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L772",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 713
+          "line": 772
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -747,9 +747,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L701",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L760",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 701
+          "line": 760
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -798,9 +798,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L743",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L802",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 743
+          "line": 802
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -900,9 +900,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L717",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L776",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 717
+          "line": 776
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -975,9 +975,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L74",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L79",
           "file": "runtime/xmem/xmem.h",
-          "line": 74
+          "line": 79
         },
         "jadeowaowa/scarlett-layer": {
           "status": "stub_candidate",
@@ -1002,9 +1002,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1139",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1198",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1139
+          "line": 1198
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1092,9 +1092,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1146",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1205",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1146
+          "line": 1205
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1137,9 +1137,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1170",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1229",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1170
+          "line": 1229
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1182,9 +1182,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1187",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1246",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1187
+          "line": 1246
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1227,9 +1227,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1131",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1190",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1131
+          "line": 1190
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1272,9 +1272,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1134",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1193",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1134
+          "line": 1193
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1317,9 +1317,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1181",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1240",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1181
+          "line": 1240
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1362,9 +1362,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1046",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1105",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1046
+          "line": 1105
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1452,9 +1452,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1235",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1294",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1235
+          "line": 1294
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1497,9 +1497,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1238",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1297",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1238
+          "line": 1297
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1542,9 +1542,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L738",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L797",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 738
+          "line": 797
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1626,9 +1626,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L983",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1042",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 983
+          "line": 1042
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1716,9 +1716,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L757",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L816",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 757
+          "line": 816
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1761,9 +1761,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L696",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L755",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 696
+          "line": 755
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -1818,9 +1818,9 @@
         },
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1235",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2043",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1235
+          "line": 2043
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2001,9 +2001,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L705",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L764",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 705
+          "line": 764
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -2046,9 +2046,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L763",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L822",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 763
+          "line": 822
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -2136,9 +2136,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L722",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L781",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 722
+          "line": 781
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -2259,9 +2259,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L1254",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L1298",
           "file": "src/xmem_mapped_pages.cpp",
-          "line": 1254
+          "line": 1298
         },
         "drycheetah84/TomBox": {
           "status": "definition_candidate",
@@ -2277,9 +2277,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L89",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L94",
           "file": "runtime/xmem/xmem.h",
-          "line": 89
+          "line": 94
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2298,9 +2298,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L1279",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L1323",
           "file": "src/xmem_mapped_pages.cpp",
-          "line": 1279
+          "line": 1323
         },
         "drycheetah84/TomBox": {
           "status": "definition_candidate",
@@ -2316,9 +2316,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L93",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L98",
           "file": "runtime/xmem/xmem.h",
-          "line": 93
+          "line": 98
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2376,9 +2376,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L2316",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L2366",
           "file": "src/xmem_mapped_pages.cpp",
-          "line": 2316
+          "line": 2366
         },
         "drycheetah84/TomBox": {
           "status": "definition_candidate",
@@ -2394,9 +2394,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L90",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L95",
           "file": "runtime/xmem/xmem.h",
-          "line": 90
+          "line": 95
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2415,9 +2415,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1164",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1223",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1164
+          "line": 1223
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -2493,9 +2493,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1153",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1212",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1153
+          "line": 1212
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -2532,9 +2532,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1128",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1187",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1128
+          "line": 1187
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -2571,9 +2571,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L935",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L994",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 935
+          "line": 994
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -2610,9 +2610,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L869",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L928",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 869
+          "line": 928
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -2688,9 +2688,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L375",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L379",
           "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 375
+          "line": 379
         },
         "omonkeyz/xbox-emulator": {
           "status": "reference",
@@ -2928,9 +2928,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L85",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L90",
           "file": "runtime/xmem/xmem.h",
-          "line": 85
+          "line": 90
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2988,9 +2988,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1156",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1215",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1156
+          "line": 1215
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -3027,9 +3027,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1159",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1218",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 1159
+          "line": 1218
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -3111,9 +3111,9 @@
         },
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1305",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2113",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1305
+          "line": 2113
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -3237,9 +3237,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L446",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L450",
           "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 446
+          "line": 450
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3270,9 +3270,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "definition_candidate",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L462",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/xasync.rs#L466",
           "file": "crates/xcl/src/hle/xgameruntime/xasync.rs",
-          "line": 462
+          "line": 466
         },
         "Freminet/ScarlettX": {
           "status": "definition_candidate",
@@ -3303,9 +3303,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L752",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L811",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 752
+          "line": 811
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -3336,9 +3336,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L733",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L792",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 733
+          "line": 792
         },
         "ivall/xcl": {
           "status": "definition_candidate",
@@ -3480,9 +3480,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L2342",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/xmem_mapped_pages.cpp#L2403",
           "file": "src/xmem_mapped_pages.cpp",
-          "line": 2342
+          "line": 2403
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -3492,9 +3492,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L91",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L96",
           "file": "runtime/xmem/xmem.h",
-          "line": 91
+          "line": 96
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -3948,9 +3948,9 @@
         },
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1317",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2125",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1317
+          "line": 2125
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -4602,9 +4602,9 @@
         },
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/gameinput.rs#L148",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/gameinput.rs#L150",
           "file": "crates/xcl/src/hle/gameinput.rs",
-          "line": 148
+          "line": 150
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -5520,9 +5520,9 @@
       "sources": {
         "R0Y00/Xbox2Windows": {
           "status": "reference",
-          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L943",
+          "source": "https://github.com/R0Y00/Xbox2Windows/blob/main/src/startup_stubs/runtime_proxy.cpp#L1002",
           "file": "src/startup_stubs/runtime_proxy.cpp",
-          "line": 943
+          "line": 1002
         },
         "ivall/xcl": {
           "status": "reference",
@@ -6156,9 +6156,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/gameinput.rs#L149",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/gameinput.rs#L151",
           "file": "crates/xcl/src/hle/gameinput.rs",
-          "line": 149
+          "line": 151
         },
         "Freminet/ScarlettX": {
           "status": "reference",
@@ -8415,9 +8415,9 @@
         },
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L161",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L182",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 161
+          "line": 182
         }
       }
     },
@@ -9711,9 +9711,9 @@
       "sources": {
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L1692",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/xgameruntime/api.rs#L1728",
           "file": "crates/xcl/src/hle/xgameruntime/api.rs",
-          "line": 1692
+          "line": 1728
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
@@ -11607,9 +11607,9 @@
         },
         "ivall/xcl": {
           "status": "reference",
-          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/gameinput.rs#L125",
+          "source": "https://github.com/ivall/xcl/blob/main/crates/xcl/src/hle/gameinput.rs#L127",
           "file": "crates/xcl/src/hle/gameinput.rs",
-          "line": 125
+          "line": 127
         }
       }
     },
@@ -11712,9 +11712,9 @@
         },
         "brcly/TuxBox": {
           "status": "reference",
-          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L87",
+          "source": "https://github.com/brcly/TuxBox/blob/main/runtime/xmem/xmem.h#L92",
           "file": "runtime/xmem/xmem.h",
-          "line": 87
+          "line": 92
         }
       }
     },
@@ -14394,9 +14394,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1709",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2506",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1709
+          "line": 2506
         }
       }
     },
@@ -14409,9 +14409,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1611",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2408",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1611
+          "line": 2408
         }
       }
     },
@@ -14424,9 +14424,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1683",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2480",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1683
+          "line": 2480
         }
       }
     },
@@ -14439,9 +14439,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1557",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2354",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1557
+          "line": 2354
         }
       }
     },
@@ -14454,9 +14454,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1573",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2370",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1573
+          "line": 2370
         }
       }
     },
@@ -14499,9 +14499,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1659",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2456",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1659
+          "line": 2456
         }
       }
     },
@@ -14514,9 +14514,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1190",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1998",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1190
+          "line": 1998
         }
       }
     },
@@ -14529,9 +14529,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1270",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2078",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1270
+          "line": 2078
         }
       }
     },
@@ -14544,9 +14544,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1755",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2552",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1755
+          "line": 2552
         }
       }
     },
@@ -14559,9 +14559,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1735",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2532",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1735
+          "line": 2532
         }
       }
     },
@@ -14574,9 +14574,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1384",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2181",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1384
+          "line": 2181
         }
       }
     },
@@ -14589,9 +14589,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1406",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2203",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1406
+          "line": 2203
         }
       }
     },
@@ -14604,9 +14604,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1400",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2197",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1400
+          "line": 2197
         }
       }
     },
@@ -14619,9 +14619,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1642",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2439",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1642
+          "line": 2439
         }
       }
     },
@@ -14634,9 +14634,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L386",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1177",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 386
+          "line": 1177
         }
       }
     },
@@ -14649,9 +14649,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L916",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1793",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 916
+          "line": 1793
         }
       }
     },
@@ -14664,9 +14664,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1423",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2220",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1423
+          "line": 2220
         }
       }
     },
@@ -14679,9 +14679,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1467",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2264",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1467
+          "line": 2264
         }
       }
     },
@@ -14694,9 +14694,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1513",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2310",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1513
+          "line": 2310
         }
       }
     },
@@ -14709,9 +14709,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1445",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2242",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1445
+          "line": 2242
         }
       }
     },
@@ -14724,9 +14724,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1490",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2287",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1490
+          "line": 2287
         }
       }
     },
@@ -14739,9 +14739,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1535",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2332",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1535
+          "line": 2332
         }
       }
     },
@@ -14754,9 +14754,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L1776",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xg_xs_shim.cpp#L2573",
           "file": "src/shims/xg_xs_shim.cpp",
-          "line": 1776
+          "line": 2573
         }
       }
     },
@@ -15219,9 +15219,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L725",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L790",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 725
+          "line": 790
         }
       }
     },
@@ -15234,9 +15234,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L150",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L151",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 150
+          "line": 151
         }
       }
     },
@@ -15249,9 +15249,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L184",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L185",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 184
+          "line": 185
         }
       }
     },
@@ -15264,9 +15264,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L178",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L179",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 178
+          "line": 179
         }
       }
     },
@@ -15279,9 +15279,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L417",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L435",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 417
+          "line": 435
         }
       }
     },
@@ -15294,9 +15294,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L138",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L139",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 138
+          "line": 139
         }
       }
     },
@@ -15309,9 +15309,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L291",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L292",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 291
+          "line": 292
         }
       }
     },
@@ -15324,9 +15324,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L191",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L192",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 191
+          "line": 192
         }
       }
     },
@@ -15339,9 +15339,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L234",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L235",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 234
+          "line": 235
         }
       }
     },
@@ -15354,9 +15354,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L455",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L473",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 455
+          "line": 473
         }
       }
     },
@@ -15369,9 +15369,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L299",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L300",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 299
+          "line": 300
         }
       }
     },
@@ -15384,9 +15384,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L268",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L269",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 268
+          "line": 269
         }
       }
     },
@@ -15399,9 +15399,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L677",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L753",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 677
+          "line": 753
         }
       }
     },
@@ -15414,9 +15414,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L513",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L584",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 513
+          "line": 584
         }
       }
     },
@@ -15429,9 +15429,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L307",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L308",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 307
+          "line": 308
         }
       }
     },
@@ -15444,9 +15444,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L463",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L481",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 463
+          "line": 481
         }
       }
     },
@@ -15459,9 +15459,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L276",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L277",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 276
+          "line": 277
         }
       }
     },
@@ -15474,9 +15474,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L123",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L124",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 123
+          "line": 124
         }
       }
     },
@@ -15489,9 +15489,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L254",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L255",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 254
+          "line": 255
         }
       }
     },
@@ -15504,9 +15504,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L262",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L263",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 262
+          "line": 263
         }
       }
     },
@@ -15519,9 +15519,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L686",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L762",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 686
+          "line": 762
         }
       }
     },
@@ -15534,9 +15534,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L400",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L413",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 400
+          "line": 413
         }
       }
     },
@@ -15549,9 +15549,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L620",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L691",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 620
+          "line": 691
         }
       }
     },
@@ -15564,9 +15564,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "definition_candidate",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L282",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/src/shims/xmem_shim.cpp#L283",
           "file": "src/shims/xmem_shim.cpp",
-          "line": 282
+          "line": 283
         }
       }
     },
@@ -15834,9 +15834,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L830",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L836",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 830
+          "line": 836
         }
       }
     },
@@ -15999,9 +15999,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L836",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L842",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 836
+          "line": 842
         }
       }
     },
@@ -16029,9 +16029,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L939",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L945",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 939
+          "line": 945
         }
       }
     },
@@ -16044,9 +16044,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L956",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L962",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 956
+          "line": 962
         }
       }
     },
@@ -16074,9 +16074,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L998",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L1004",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 998
+          "line": 1004
         }
       }
     },
@@ -16119,9 +16119,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L930",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L936",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 930
+          "line": 936
         }
       }
     },
@@ -16134,9 +16134,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L936",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L942",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 936
+          "line": 942
         }
       }
     },
@@ -16284,9 +16284,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L949",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L955",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 949
+          "line": 955
         }
       }
     },
@@ -16329,9 +16329,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L943",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L949",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 943
+          "line": 949
         }
       }
     },
@@ -16359,9 +16359,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L953",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L959",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 953
+          "line": 959
         }
       }
     },
@@ -16374,9 +16374,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L927",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L933",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 927
+          "line": 933
         }
       }
     },
@@ -16389,9 +16389,9 @@
       "sources": {
         "californiaAlmonds/OpenScarlett": {
           "status": "reference",
-          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L933",
+          "source": "https://github.com/californiaAlmonds/OpenScarlett/blob/main/include/openscarlett/gpu/d3d12_xs_abi.h#L939",
           "file": "include/openscarlett/gpu/d3d12_xs_abi.h",
-          "line": 933
+          "line": 939
         }
       }
     },
@@ -16651,5 +16651,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-02T02:57:50Z"
+  "generated_at": "2026-12-03T07:45:10Z"
 }
