@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-03T07:45:10Z",
+  "generated_at": "2026-12-04T08:01:42Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1610,7 +1610,7 @@
         }
       ],
       "last_successful_scan": "2026-12-03T07:45:10Z",
-      "scan_error": null,
+      "scan_error": "GitHub API HTTP 451 for /repos/R0Y00/Xbox2Windows",
       "coverage": {
         "catalog_total": 20,
         "inventory": {
@@ -1732,14 +1732,10 @@
         }
       },
       "api_scan": {
-        "status": "partial",
-        "files_scanned": 48,
-        "candidate_files": 370,
-        "files_failed": 0,
-        "truncated_tree": false,
-        "limited": true,
-        "note": "Bounded static scan. Definitions are syntactic candidates, not proven implementations. Unseen means not detected in sampled files.",
-        "symbols_found": 126
+        "status": "stale",
+        "files_scanned": 0,
+        "error": "Upstream metadata scan failed",
+        "symbols_found": 0
       }
     },
     {
@@ -1795,7 +1791,7 @@
         }
       ],
       "last_successful_scan": "2026-12-03T07:45:10Z",
-      "scan_error": null,
+      "scan_error": "GitHub API HTTP 451 for /repos/ivall/xcl",
       "coverage": {
         "catalog_total": 20,
         "inventory": {
@@ -1899,14 +1895,10 @@
         }
       },
       "api_scan": {
-        "status": "partial",
-        "files_scanned": 48,
-        "candidate_files": 242,
-        "files_failed": 0,
-        "truncated_tree": false,
-        "limited": true,
-        "note": "Bounded static scan. Definitions are syntactic candidates, not proven implementations. Unseen means not detected in sampled files.",
-        "symbols_found": 400
+        "status": "stale",
+        "files_scanned": 0,
+        "error": "Upstream metadata scan failed",
+        "symbols_found": 0
       }
     },
     {
@@ -1923,10 +1915,10 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1840,
-      "forks": 119,
+      "stars": 1838,
+      "forks": 117,
       "open_prs": 27,
-      "open_issues_estimate": 29,
+      "open_issues_estimate": 30,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 595,
       "commits_30d_capped": false,
@@ -1961,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-03T07:45:10Z",
+      "last_successful_scan": "2026-12-04T08:01:42Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2136,9 +2128,9 @@
       "description_upstream": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly",
       "archived": false,
       "stars": 100,
-      "forks": 11,
+      "forks": 10,
       "open_prs": 0,
-      "open_issues_estimate": 3,
+      "open_issues_estimate": 4,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 142,
       "commits_30d_capped": false,
@@ -2173,7 +2165,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-03T07:45:10Z",
+      "last_successful_scan": "2026-12-04T08:01:42Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2254,10 +2246,10 @@
       "branch_scanned": "main",
       "description_upstream": "Experimental, clean-room Xbox Series X|S (Scarlett) HLE and compatibility layer for Windows x64.",
       "archived": false,
-      "stars": 271,
-      "forks": 25,
-      "open_prs": 33,
-      "open_issues_estimate": 4,
+      "stars": 272,
+      "forks": 23,
+      "open_prs": 22,
+      "open_issues_estimate": 5,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 57,
       "commits_30d_capped": false,
@@ -2292,7 +2284,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-03T07:45:10Z",
+      "last_successful_scan": "2026-12-04T08:01:42Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2426,12 +2418,12 @@
       "branch_scanned": "main",
       "description_upstream": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux",
       "archived": false,
-      "stars": 250,
-      "forks": 15,
+      "stars": 252,
+      "forks": 16,
       "open_prs": 4,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 441,
+      "commits_30d": 439,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-30T01:48:00Z",
       "last_commit_sha": "1e59305492559c2cfa0a2212fc944ff18b329550",
@@ -2467,7 +2459,7 @@
           "date": "2026-11-30T01:30:09Z"
         }
       ],
-      "last_successful_scan": "2026-12-03T07:45:10Z",
+      "last_successful_scan": "2026-12-04T08:01:42Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2791,7 +2783,7 @@
         }
       ],
       "last_successful_scan": "2026-12-03T07:45:10Z",
-      "scan_error": null,
+      "scan_error": "GitHub API HTTP 451 for /repos/californiaAlmonds/OpenScarlett",
       "coverage": {
         "catalog_total": 20,
         "inventory": {
@@ -2917,14 +2909,10 @@
         }
       },
       "api_scan": {
-        "status": "partial",
-        "files_scanned": 48,
-        "candidate_files": 161,
-        "files_failed": 0,
-        "truncated_tree": false,
-        "limited": true,
-        "note": "Bounded static scan. Definitions are syntactic candidates, not proven implementations. Unseen means not detected in sampled files.",
-        "symbols_found": 400
+        "status": "stale",
+        "files_scanned": 0,
+        "error": "Upstream metadata scan failed",
+        "symbols_found": 0
       }
     },
     {
@@ -2981,7 +2969,7 @@
         }
       ],
       "last_successful_scan": "2026-12-03T07:45:10Z",
-      "scan_error": null,
+      "scan_error": "GitHub API HTTP 451 for /repos/brcly/TuxBox",
       "coverage": {
         "catalog_total": 20,
         "inventory": {
@@ -3079,14 +3067,10 @@
         "metric_forecasts": {}
       },
       "api_scan": {
-        "status": "partial",
-        "files_scanned": 48,
-        "candidate_files": 1011,
-        "files_failed": 0,
-        "truncated_tree": false,
-        "limited": true,
-        "note": "Bounded static scan. Definitions are syntactic candidates, not proven implementations. Unseen means not detected in sampled files.",
-        "symbols_found": 38
+        "status": "stale",
+        "files_scanned": 0,
+        "error": "Upstream metadata scan failed",
+        "symbols_found": 0
       }
     },
     {
@@ -3106,7 +3090,7 @@
       "stars": 46,
       "forks": 2,
       "open_prs": 1,
-      "open_issues_estimate": 1,
+      "open_issues_estimate": 2,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 161,
       "commits_30d_capped": false,
@@ -3141,7 +3125,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-03T07:45:10Z",
+      "last_successful_scan": "2026-12-04T08:01:42Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3256,7 +3240,7 @@
           "date": "2026-11-21T18:22:40Z"
         }
       ],
-      "last_successful_scan": "2026-12-03T07:45:10Z",
+      "last_successful_scan": "2026-12-04T08:01:42Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3283,9 +3267,9 @@
       },
       "api_scan": {
         "status": "partial",
-        "files_scanned": 47,
+        "files_scanned": 48,
         "candidate_files": 53,
-        "files_failed": 1,
+        "files_failed": 0,
         "truncated_tree": false,
         "limited": true,
         "note": "Bounded static scan. Definitions are syntactic candidates, not proven implementations. Unseen means not detected in sampled files.",
