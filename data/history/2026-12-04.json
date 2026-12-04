@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-04T08:01:42Z",
+  "generated_at": "2026-12-04T20:58:11Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1915,7 +1915,7 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1838,
+      "stars": 1837,
       "forks": 117,
       "open_prs": 27,
       "open_issues_estimate": 30,
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-04T08:01:42Z",
+      "last_successful_scan": "2026-12-04T20:58:11Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2127,7 +2127,7 @@
       "branch_scanned": "master",
       "description_upstream": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly",
       "archived": false,
-      "stars": 100,
+      "stars": 99,
       "forks": 10,
       "open_prs": 0,
       "open_issues_estimate": 4,
@@ -2165,7 +2165,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-04T08:01:42Z",
+      "last_successful_scan": "2026-12-04T20:58:11Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2246,8 +2246,8 @@
       "branch_scanned": "main",
       "description_upstream": "Experimental, clean-room Xbox Series X|S (Scarlett) HLE and compatibility layer for Windows x64.",
       "archived": false,
-      "stars": 272,
-      "forks": 23,
+      "stars": 273,
+      "forks": 22,
       "open_prs": 22,
       "open_issues_estimate": 5,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
@@ -2284,7 +2284,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-04T08:01:42Z",
+      "last_successful_scan": "2026-12-04T20:58:11Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2418,48 +2418,48 @@
       "branch_scanned": "main",
       "description_upstream": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux",
       "archived": false,
-      "stars": 252,
+      "stars": 253,
       "forks": 16,
       "open_prs": 4,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 439,
+      "commits_30d": 444,
       "commits_30d_capped": false,
-      "last_commit_at": "2026-11-30T01:48:00Z",
-      "last_commit_sha": "1e59305492559c2cfa0a2212fc944ff18b329550",
-      "last_push_at": "2026-11-30T01:52:28Z",
-      "new_commits_since_scan": 0,
+      "last_commit_at": "2026-12-04T08:35:23Z",
+      "last_commit_sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
+      "last_push_at": "2026-12-04T08:43:16Z",
+      "new_commits_since_scan": 5,
       "latest_release": {
         "tag": "0.1.0",
         "url": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.1.0"
       },
       "recent_commits": [
         {
-          "sha": "1e59305492559c2cfa0a2212fc944ff18b329550",
-          "message": "fix(d3d12x): avoid false resource tombstones across recycled heap addresses",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/1e59305492559c2cfa0a2212fc944ff18b329550",
-          "date": "2026-11-30T01:48:00Z"
+          "sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
+          "message": "perf(xmem,dstorage): split placeholders lazily, batch page mappings, and bound host commit budget",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/ca028920ec163b0a175635f2a9277ccb67e32197",
+          "date": "2026-12-04T08:35:23Z"
         },
         {
-          "sha": "9d0e86c397dee4ce4bb53cf42bb99a7460fa29a5",
-          "message": "docs(compat): update verified compatibility states",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/9d0e86c397dee4ce4bb53cf42bb99a7460fa29a5",
-          "date": "2026-11-30T01:47:13Z"
+          "sha": "870b5b58a107152c480ce93ec9ae82a9192386b4",
+          "message": "feat(d3d12x): decode raw bindless GFX10 T# descriptors, build host DXR acceleration structures, and recycle in-flight command lists",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/870b5b58a107152c480ce93ec9ae82a9192386b4",
+          "date": "2026-12-04T07:48:51Z"
         },
         {
-          "sha": "e9420fed9895e86cdff5414389d564befcbbe2e1",
-          "message": "fix(d3d12x,combase): keep Durango texture mip chains intact and expose default User Id",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/e9420fed9895e86cdff5414389d564befcbbe2e1",
-          "date": "2026-11-30T01:43:13Z"
+          "sha": "b4a2c15e31719d093c4764f4911a36b2d762b587",
+          "message": "feat(d3d12x): persist host ID3D12PipelineLibrary cache and use 16 MiB PSO worker stacks",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/b4a2c15e31719d093c4764f4911a36b2d762b587",
+          "date": "2026-12-04T07:27:07Z"
         },
         {
-          "sha": "18a8e29f794222e635df2096b804571b611b90f2",
-          "message": "feat(runtime,d3d11x,xg): report mapped images as MEM_IMAGE, translate console D3D11 shaders, upgrade legacy D3D11On12 swap chains, and align XG layouts",
-          "url": "https://github.com/sammwyy/xvalkyrie/commit/18a8e29f794222e635df2096b804571b611b90f2",
-          "date": "2026-11-30T01:30:09Z"
+          "sha": "66bcdb19f57f738e84ce466f9e82c850c9805ce4",
+          "message": "feat(shader): support RDNA2 global loads, BVH ray queries, dot products, cubemap gradients, and PC-relative branches",
+          "url": "https://github.com/sammwyy/xvalkyrie/commit/66bcdb19f57f738e84ce466f9e82c850c9805ce4",
+          "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-04T08:01:42Z",
+      "last_successful_scan": "2026-12-04T20:58:11Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2552,7 +2552,7 @@
       "api_scan": {
         "status": "partial",
         "files_scanned": 48,
-        "candidate_files": 232,
+        "candidate_files": 231,
         "files_failed": 0,
         "truncated_tree": false,
         "limited": true,
@@ -3125,7 +3125,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-04T08:01:42Z",
+      "last_successful_scan": "2026-12-04T20:58:11Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3240,7 +3240,7 @@
           "date": "2026-11-21T18:22:40Z"
         }
       ],
-      "last_successful_scan": "2026-12-04T08:01:42Z",
+      "last_successful_scan": "2026-12-04T20:58:11Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,

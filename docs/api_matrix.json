@@ -33,9 +33,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3059",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3115",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3059
+          "line": 3115
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -72,9 +72,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L485",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1062",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 485
+          "line": 1062
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -111,9 +111,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L726",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1382",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 726
+          "line": 1382
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -150,9 +150,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L493",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1070",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 493
+          "line": 1070
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -189,9 +189,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L727",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1383",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 727
+          "line": 1383
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -228,9 +228,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L763",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1419",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 763
+          "line": 1419
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -267,9 +267,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3062",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3118",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3062
+          "line": 3118
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -606,9 +606,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L770",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1426",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 770
+          "line": 1426
         },
         "jadeowaowa/scarlett-layer": {
           "status": "stub_candidate",
@@ -639,9 +639,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L779",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1435",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 779
+          "line": 1435
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -672,9 +672,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_placement.cpp#L198",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_placement.cpp#L228",
           "file": "src/runtime/libs/xmem/xmem_placement.cpp",
-          "line": 198
+          "line": 228
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -804,9 +804,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_placement.cpp#L574",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_placement.cpp#L604",
           "file": "src/runtime/libs/xmem/xmem_placement.cpp",
-          "line": 574
+          "line": 604
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -930,9 +930,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L765",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1421",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 765
+          "line": 1421
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -957,9 +957,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L767",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1423",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 767
+          "line": 1423
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -978,9 +978,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L777",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1433",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 777
+          "line": 1433
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -1011,9 +1011,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L768",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1424",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 768
+          "line": 1424
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -1596,9 +1596,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_placement.cpp#L768",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_placement.cpp#L798",
           "file": "src/runtime/libs/xmem/xmem_placement.cpp",
-          "line": 768
+          "line": 798
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -1629,9 +1629,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L764",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1420",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 764
+          "line": 1420
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2943,9 +2943,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L735",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1391",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 735
+          "line": 1391
         },
         "Ender-0001/GDKScarlett": {
           "status": "definition_candidate",
@@ -2964,9 +2964,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L769",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1425",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 769
+          "line": 1425
         },
         "jadeowaowa/scarlett-layer": {
           "status": "definition_candidate",
@@ -2991,9 +2991,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L730",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1386",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 730
+          "line": 1386
         }
       }
     },
@@ -3768,9 +3768,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3063",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3119",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3063
+          "line": 3119
         }
       }
     },
@@ -3789,9 +3789,9 @@
         },
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3065",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3121",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3065
+          "line": 3121
         }
       }
     },
@@ -5334,9 +5334,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3064",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/d3d12_x/d3d12_x_device.cpp#L3120",
           "file": "src/runtime/libs/d3d12_x/d3d12_x_device.cpp",
-          "line": 3064
+          "line": 3120
         }
       }
     },
@@ -8619,9 +8619,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L731",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1387",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 731
+          "line": 1387
         }
       }
     },
@@ -8634,9 +8634,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L771",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1427",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 771
+          "line": 1427
         }
       }
     },
@@ -8664,9 +8664,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L733",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1389",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 733
+          "line": 1389
         }
       }
     },
@@ -8679,9 +8679,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L736",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1392",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 736
+          "line": 1392
         }
       }
     },
@@ -8694,9 +8694,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L766",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1422",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 766
+          "line": 1422
         }
       }
     },
@@ -8709,9 +8709,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L774",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1430",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 774
+          "line": 1430
         }
       }
     },
@@ -8724,9 +8724,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L776",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1432",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 776
+          "line": 1432
         }
       }
     },
@@ -8739,9 +8739,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L773",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1429",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 773
+          "line": 1429
         }
       }
     },
@@ -8754,9 +8754,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L780",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1436",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 780
+          "line": 1436
         }
       }
     },
@@ -8769,9 +8769,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L748",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1404",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 748
+          "line": 1404
         }
       }
     },
@@ -8784,9 +8784,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L734",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1390",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 734
+          "line": 1390
         }
       }
     },
@@ -8799,9 +8799,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L737",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1393",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 737
+          "line": 1393
         }
       }
     },
@@ -8814,9 +8814,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L732",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1388",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 732
+          "line": 1388
         }
       }
     },
@@ -8829,9 +8829,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L778",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1434",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 778
+          "line": 1434
         }
       }
     },
@@ -8844,9 +8844,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L775",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1431",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 775
+          "line": 1431
         }
       }
     },
@@ -8859,9 +8859,9 @@
       "sources": {
         "sammwyy/xvalkyrie": {
           "status": "reference",
-          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L772",
+          "source": "https://github.com/sammwyy/xvalkyrie/blob/main/src/runtime/libs/xmem/xmem_pages.cpp#L1428",
           "file": "src/runtime/libs/xmem/xmem_pages.cpp",
-          "line": 772
+          "line": 1428
         }
       }
     },
@@ -12421,5 +12421,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-04T08:01:42Z"
+  "generated_at": "2026-12-04T20:58:11Z"
 }
