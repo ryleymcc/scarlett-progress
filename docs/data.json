@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-05T07:59:22Z",
+  "generated_at": "2026-12-05T20:39:59Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1915,10 +1915,10 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1836,
+      "stars": 1834,
       "forks": 117,
       "open_prs": 27,
-      "open_issues_estimate": 30,
+      "open_issues_estimate": 31,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 595,
       "commits_30d_capped": false,
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T07:59:22Z",
+      "last_successful_scan": "2026-12-05T20:39:59Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2165,7 +2165,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T07:59:22Z",
+      "last_successful_scan": "2026-12-05T20:39:59Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2247,7 +2247,7 @@
       "description_upstream": "Experimental, clean-room Xbox Series X|S (Scarlett) HLE and compatibility layer for Windows x64.",
       "archived": false,
       "stars": 273,
-      "forks": 22,
+      "forks": 23,
       "open_prs": 22,
       "open_issues_estimate": 5,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
@@ -2284,7 +2284,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T07:59:22Z",
+      "last_successful_scan": "2026-12-05T20:39:59Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2459,7 +2459,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T07:59:22Z",
+      "last_successful_scan": "2026-12-05T20:39:59Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3125,7 +3125,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T07:59:22Z",
+      "last_successful_scan": "2026-12-05T20:39:59Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3240,7 +3240,7 @@
           "date": "2026-11-21T18:22:40Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T07:59:22Z",
+      "last_successful_scan": "2026-12-05T20:39:59Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
