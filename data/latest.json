@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-05T20:39:59Z",
+  "generated_at": "2026-12-06T07:46:25Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1915,7 +1915,7 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1834,
+      "stars": 1835,
       "forks": 117,
       "open_prs": 27,
       "open_issues_estimate": 31,
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T20:39:59Z",
+      "last_successful_scan": "2026-12-06T07:46:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2128,7 +2128,7 @@
       "description_upstream": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly",
       "archived": false,
       "stars": 99,
-      "forks": 10,
+      "forks": 9,
       "open_prs": 0,
       "open_issues_estimate": 4,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
@@ -2165,7 +2165,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T20:39:59Z",
+      "last_successful_scan": "2026-12-06T07:46:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2284,7 +2284,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T20:39:59Z",
+      "last_successful_scan": "2026-12-06T07:46:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2459,7 +2459,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T20:39:59Z",
+      "last_successful_scan": "2026-12-06T07:46:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3125,7 +3125,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T20:39:59Z",
+      "last_successful_scan": "2026-12-06T07:46:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3240,7 +3240,7 @@
           "date": "2026-11-21T18:22:40Z"
         }
       ],
-      "last_successful_scan": "2026-12-05T20:39:59Z",
+      "last_successful_scan": "2026-12-06T07:46:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
