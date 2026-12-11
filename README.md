@@ -15,17 +15,17 @@ There is no reliable single percentage for “GTA VI emulation progress.” Comm
 ## Master status
 
 <!-- TRACKER_TABLE_START -->
-Latest snapshot: **2026-12-10T23:02:18Z**. Every count is upstream activity, **not** game compatibility.
+Latest snapshot: **2026-12-11T15:21:17Z**. Every count is upstream activity, **not** game compatibility.
 
 | Project | Commits (30d) | Last code commit | Open PRs | Stars | Published metrics |
 |---|---:|---|---:|---:|---:|
 | [Leonida](https://github.com/ItsNotRexed/Leonida) | 1000+ | 2026-11-23 ⚠ stale | ? | 17313 | 1 tracked |
 | [Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | 1000+ | 2026-12-03 ⚠ stale | 108 | 2093 | 2 tracked |
 | [XCL](https://github.com/ivall/xcl) | 1000+ | 2026-12-03 ⚠ stale | ? | 9068 | 1 tracked |
-| [Xbox Emulator](https://github.com/omonkeyz/xbox-emulator) | 595 | 2026-11-25 | 27 | 1821 | 2 tracked |
+| [Xbox Emulator](https://github.com/omonkeyz/xbox-emulator) | 595 | 2026-11-25 | 27 | 1818 | 2 tracked |
 | [TomBox](https://github.com/drycheetah84/TomBox) | 142 | 2026-11-22 | 0 | 99 | 0 tracked |
 | [ScarlettX](https://github.com/Freminet/ScarlettX) | 57 | 2026-11-22 | 22 | 273 | 2 tracked |
-| [xvalkyrie](https://github.com/sammwyy/xvalkyrie) | 411 | 2026-12-04 | 4 | 251 | 0 tracked |
+| [xvalkyrie](https://github.com/sammwyy/xvalkyrie) | 408 | 2026-12-04 | 4 | 252 | 0 tracked |
 | [AnyXboxX](https://github.com/LooperSalty/AnyXboxX) | 1000+ | 2026-11-28 ⚠ stale | 74 | 597 | 0 tracked |
 | [OpenScarlett](https://github.com/californiaAlmonds/OpenScarlett) | 655 | 2026-12-02 ⚠ stale | 2 | 109 | 2 tracked |
 | [TuxBox](https://github.com/brcly/TuxBox) | 1000+ | 2026-12-02 ⚠ stale | 15 | 421 | 0 tracked |
