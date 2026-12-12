@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-11T15:21:17Z",
+  "generated_at": "2026-12-12T09:44:32Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1915,7 +1915,7 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1818,
+      "stars": 1816,
       "forks": 117,
       "open_prs": 27,
       "open_issues_estimate": 30,
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-11T15:21:17Z",
+      "last_successful_scan": "2026-12-12T09:44:32Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2165,7 +2165,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-11T15:21:17Z",
+      "last_successful_scan": "2026-12-12T09:44:32Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2284,7 +2284,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-11T15:21:17Z",
+      "last_successful_scan": "2026-12-12T09:44:32Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2419,11 +2419,11 @@
       "description_upstream": "Xbox One (Durango) & Series X|S (Scarlett) compatibility layer & shader translator for Windows and Linux",
       "archived": false,
       "stars": 252,
-      "forks": 16,
-      "open_prs": 4,
+      "forks": 17,
+      "open_prs": 6,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 408,
+      "commits_30d": 406,
       "commits_30d_capped": false,
       "last_commit_at": "2026-12-04T08:35:23Z",
       "last_commit_sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
@@ -2459,7 +2459,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-11T15:21:17Z",
+      "last_successful_scan": "2026-12-12T09:44:32Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3125,7 +3125,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-11T15:21:17Z",
+      "last_successful_scan": "2026-12-12T09:44:32Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3240,7 +3240,7 @@
           "date": "2026-11-21T18:22:40Z"
         }
       ],
-      "last_successful_scan": "2026-12-11T15:21:17Z",
+      "last_successful_scan": "2026-12-12T09:44:32Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
