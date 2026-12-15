@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-14T14:27:04Z",
+  "generated_at": "2026-12-15T14:07:14Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1915,7 +1915,7 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1817,
+      "stars": 1813,
       "forks": 116,
       "open_prs": 24,
       "open_issues_estimate": 30,
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-14T14:27:04Z",
+      "last_successful_scan": "2026-12-15T14:07:14Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2165,7 +2165,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-14T14:27:04Z",
+      "last_successful_scan": "2026-12-15T14:07:14Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2246,7 +2246,7 @@
       "branch_scanned": "main",
       "description_upstream": "Experimental, clean-room Xbox Series X|S (Scarlett) HLE and compatibility layer for Windows x64.",
       "archived": false,
-      "stars": 272,
+      "stars": 271,
       "forks": 22,
       "open_prs": 18,
       "open_issues_estimate": 6,
@@ -2284,7 +2284,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-14T14:27:04Z",
+      "last_successful_scan": "2026-12-15T14:07:14Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2423,7 +2423,7 @@
       "open_prs": 6,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 401,
+      "commits_30d": 395,
       "commits_30d_capped": false,
       "last_commit_at": "2026-12-04T08:35:23Z",
       "last_commit_sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
@@ -2459,7 +2459,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-14T14:27:04Z",
+      "last_successful_scan": "2026-12-15T14:07:14Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3083,7 +3083,7 @@
       "scope": "Xbox Series X|S",
       "description": "Experimental Windows x64 and D3D12 GDK layer",
       "priority": "Core runtime",
-      "url": "https://github.com/jadeowaowa/scarlett-layer",
+      "url": "https://github.com/vampiiblood/scarlett-layer",
       "branch_scanned": "main",
       "description_upstream": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables",
       "archived": false,
@@ -3103,29 +3103,29 @@
         {
           "sha": "0e436b3e1c654765b193c1cb705918fbf101b10b",
           "message": "fix(tests): align ILocalGameInputReading and ILocalGIRead vtables with GDK v0 IGameInputReading",
-          "url": "https://github.com/jadeowaowa/scarlett-layer/commit/0e436b3e1c654765b193c1cb705918fbf101b10b",
+          "url": "https://github.com/vampiiblood/scarlett-layer/commit/0e436b3e1c654765b193c1cb705918fbf101b10b",
           "date": "2026-11-24T00:30:33Z"
         },
         {
           "sha": "de01a07e14a2e1bdef0aaeb61fa516c88568880a",
           "message": "fix(d3d12_xs): remove duplicate shadowDst mirror blocks in CBV/UAV creation",
-          "url": "https://github.com/jadeowaowa/scarlett-layer/commit/de01a07e14a2e1bdef0aaeb61fa516c88568880a",
+          "url": "https://github.com/vampiiblood/scarlett-layer/commit/de01a07e14a2e1bdef0aaeb61fa516c88568880a",
           "date": "2026-11-24T00:09:14Z"
         },
         {
           "sha": "7e6e684222ffd81c5b06627183806599042e9c7b",
           "message": "fix(d3d12_xs): 4KiB inline command-list pad, shadow descriptor heaps, UAV/RTV guards, and default topology fallback",
-          "url": "https://github.com/jadeowaowa/scarlett-layer/commit/7e6e684222ffd81c5b06627183806599042e9c7b",
+          "url": "https://github.com/vampiiblood/scarlett-layer/commit/7e6e684222ffd81c5b06627183806599042e9c7b",
           "date": "2026-11-24T00:07:36Z"
         },
         {
           "sha": "83fd0508cc4de7b1c9392bb0e6659485586e82fb",
           "message": "Fix CI: echo 0x20000 GameInputKind bit in GetCurrentReading when requested",
-          "url": "https://github.com/jadeowaowa/scarlett-layer/commit/83fd0508cc4de7b1c9392bb0e6659485586e82fb",
+          "url": "https://github.com/vampiiblood/scarlett-layer/commit/83fd0508cc4de7b1c9392bb0e6659485586e82fb",
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-14T14:27:04Z",
+      "last_successful_scan": "2026-12-15T14:07:14Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3240,7 +3240,7 @@
           "date": "2026-11-21T18:22:40Z"
         }
       ],
-      "last_successful_scan": "2026-12-14T14:27:04Z",
+      "last_successful_scan": "2026-12-15T14:07:14Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
