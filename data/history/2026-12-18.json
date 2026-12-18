@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-18T05:34:40Z",
+  "generated_at": "2026-12-18T12:58:05Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-18T05:34:40Z",
+      "last_successful_scan": "2026-12-18T12:58:05Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2132,7 +2132,7 @@
       "open_prs": 0,
       "open_issues_estimate": 4,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 50,
+      "commits_30d": 44,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-22T22:42:06Z",
       "last_commit_sha": "4f66ea98423e02e1cbb1d6d068e55e3a98d408fd",
@@ -2165,7 +2165,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-18T05:34:40Z",
+      "last_successful_scan": "2026-12-18T12:58:05Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2284,7 +2284,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-18T05:34:40Z",
+      "last_successful_scan": "2026-12-18T12:58:05Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2459,7 +2459,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-18T05:34:40Z",
+      "last_successful_scan": "2026-12-18T12:58:05Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3125,7 +3125,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-18T05:34:40Z",
+      "last_successful_scan": "2026-12-18T12:58:05Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3240,7 +3240,7 @@
           "date": "2026-11-21T18:22:40Z"
         }
       ],
-      "last_successful_scan": "2026-12-18T05:34:40Z",
+      "last_successful_scan": "2026-12-18T12:58:05Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
