@@ -15,7 +15,7 @@ There is no reliable single percentage for “GTA VI emulation progress.” Comm
 ## Master status
 
 <!-- TRACKER_TABLE_START -->
-Latest snapshot: **2026-12-20T21:44:21Z**. Every count is upstream activity, **not** game compatibility.
+Latest snapshot: **2026-12-21T05:52:16Z**. Every count is upstream activity, **not** game compatibility.
 
 | Project | Commits (30d) | Last code commit | Open PRs | Stars | Published metrics |
 |---|---:|---|---:|---:|---:|
@@ -23,13 +23,13 @@ Latest snapshot: **2026-12-20T21:44:21Z**. Every count is upstream activity, **n
 | [Xbox2Windows](https://github.com/R0Y00/Xbox2Windows) | 1000+ | 2026-12-03 ⚠ stale | 108 | 2093 | 2 tracked |
 | [XCL](https://github.com/ivall/xcl) | 1000+ | 2026-12-03 ⚠ stale | ? | 9068 | 1 tracked |
 | [Xbox Emulator](https://github.com/omonkeyz/xbox-emulator) | 595 | 2026-11-25 | 24 | 1808 | 2 tracked |
-| [TomBox](https://github.com/drycheetah84/TomBox) | 38 | 2026-11-22 | 0 | 99 | 0 tracked |
-| [ScarlettX](https://github.com/Freminet/ScarlettX) | 44 | 2026-11-22 | 18 | 272 | 2 tracked |
-| [xvalkyrie](https://github.com/sammwyy/xvalkyrie) | 368 | 2026-12-04 | 6 | 254 | 0 tracked |
+| [TomBox](https://github.com/drycheetah84/TomBox) | 34 | 2026-11-22 | 0 | 99 | 0 tracked |
+| [ScarlettX](https://github.com/Freminet/ScarlettX) | 43 | 2026-11-22 | 18 | 272 | 2 tracked |
+| [xvalkyrie](https://github.com/sammwyy/xvalkyrie) | 366 | 2026-12-04 | 6 | 254 | 0 tracked |
 | [AnyXboxX](https://github.com/LooperSalty/AnyXboxX) | 1000+ | 2026-11-28 ⚠ stale | 74 | 597 | 0 tracked |
 | [OpenScarlett](https://github.com/californiaAlmonds/OpenScarlett) | 655 | 2026-12-02 ⚠ stale | 2 | 109 | 2 tracked |
 | [TuxBox](https://github.com/brcly/TuxBox) | 1000+ | 2026-12-02 ⚠ stale | 15 | 421 | 0 tracked |
-| [scarlett-layer](https://github.com/jadeowaowa/scarlett-layer) | 132 | 2026-11-24 | 1 | 48 | 0 tracked |
+| [scarlett-layer](https://github.com/jadeowaowa/scarlett-layer) | 71 | 2026-11-24 | 1 | 48 | 0 tracked |
 | [GDKScarlett](https://github.com/Ender-0001/GDKScarlett) | 2 | 2026-11-21 | 0 | 17 | 0 tracked |
 | [americas-recomp](https://github.com/realdody/americas-recomp) (`xbox-series` branch) | 1000+ | 2026-11-22 ⚠ stale | 7 | 536 | 0 tracked |
 <!-- TRACKER_TABLE_END -->
