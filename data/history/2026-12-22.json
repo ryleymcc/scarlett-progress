@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-22T14:18:25Z",
+  "generated_at": "2026-12-22T23:16:17Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1920,7 +1920,7 @@
       "open_prs": 24,
       "open_issues_estimate": 31,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 454,
+      "commits_30d": 350,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-25T13:19:29Z",
       "last_commit_sha": "a618736df799d21d9a565d08893355fc3c96fdf5",
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-22T14:18:25Z",
+      "last_successful_scan": "2026-12-22T23:16:17Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2132,28 +2132,15 @@
       "open_prs": 0,
       "open_issues_estimate": 4,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 2,
+      "commits_30d": 0,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-22T22:42:06Z",
       "last_commit_sha": "4f66ea98423e02e1cbb1d6d068e55e3a98d408fd",
       "last_push_at": "2026-11-22T22:42:07Z",
       "new_commits_since_scan": 0,
       "latest_release": null,
-      "recent_commits": [
-        {
-          "sha": "4f66ea98423e02e1cbb1d6d068e55e3a98d408fd",
-          "message": "Merge pull request #3 from RonLogic/shader-compute-readback",
-          "url": "https://github.com/drycheetah84/TomBox/commit/4f66ea98423e02e1cbb1d6d068e55e3a98d408fd",
-          "date": "2026-11-22T22:42:06Z"
-        },
-        {
-          "sha": "4c5bff9ee23c07e8604a6ed18ded2203948f8594",
-          "message": "Merge latest upstream master into shader-compute-readback",
-          "url": "https://github.com/drycheetah84/TomBox/commit/4c5bff9ee23c07e8604a6ed18ded2203948f8594",
-          "date": "2026-11-22T16:54:36Z"
-        }
-      ],
-      "last_successful_scan": "2026-12-22T14:18:25Z",
+      "recent_commits": [],
+      "last_successful_scan": "2026-12-22T23:16:17Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2247,7 +2234,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-22T14:18:25Z",
+      "last_successful_scan": "2026-12-22T23:16:17Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2386,7 +2373,7 @@
       "open_prs": 6,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 289,
+      "commits_30d": 257,
       "commits_30d_capped": false,
       "last_commit_at": "2026-12-04T08:35:23Z",
       "last_commit_sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
@@ -2422,7 +2409,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-22T14:18:25Z",
+      "last_successful_scan": "2026-12-22T23:16:17Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3088,7 +3075,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-22T14:18:25Z",
+      "last_successful_scan": "2026-12-22T23:16:17Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3190,7 +3177,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-22T14:18:25Z",
+      "last_successful_scan": "2026-12-22T23:16:17Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
