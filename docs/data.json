@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-21T15:43:09Z",
+  "generated_at": "2026-12-22T00:46:38Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1915,12 +1915,12 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1808,
+      "stars": 1807,
       "forks": 116,
       "open_prs": 24,
       "open_issues_estimate": 31,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 550,
+      "commits_30d": 501,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-25T13:19:29Z",
       "last_commit_sha": "a618736df799d21d9a565d08893355fc3c96fdf5",
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-21T15:43:09Z",
+      "last_successful_scan": "2026-12-22T00:46:38Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2132,7 +2132,7 @@
       "open_prs": 0,
       "open_issues_estimate": 4,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 21,
+      "commits_30d": 8,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-22T22:42:06Z",
       "last_commit_sha": "4f66ea98423e02e1cbb1d6d068e55e3a98d408fd",
@@ -2165,7 +2165,7 @@
           "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-21T15:43:09Z",
+      "last_successful_scan": "2026-12-22T00:46:38Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2251,7 +2251,7 @@
       "open_prs": 18,
       "open_issues_estimate": 6,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 24,
+      "commits_30d": 23,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-22T10:38:04Z",
       "last_commit_sha": "01c642cf62a6d9978f535e2c438c488ebcb4cd39",
@@ -2284,7 +2284,7 @@
           "date": "2026-11-22T10:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-21T15:43:09Z",
+      "last_successful_scan": "2026-12-22T00:46:38Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2423,7 +2423,7 @@
       "open_prs": 6,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 366,
+      "commits_30d": 359,
       "commits_30d_capped": false,
       "last_commit_at": "2026-12-04T08:35:23Z",
       "last_commit_sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
@@ -2459,7 +2459,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-21T15:43:09Z",
+      "last_successful_scan": "2026-12-22T00:46:38Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3092,7 +3092,7 @@
       "open_prs": 1,
       "open_issues_estimate": 2,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 48,
+      "commits_30d": 30,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-24T00:30:33Z",
       "last_commit_sha": "0e436b3e1c654765b193c1cb705918fbf101b10b",
@@ -3125,7 +3125,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-21T15:43:09Z",
+      "last_successful_scan": "2026-12-22T00:46:38Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3219,28 +3219,15 @@
       "open_prs": 0,
       "open_issues_estimate": 1,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 2,
+      "commits_30d": 0,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-21T18:55:26Z",
       "last_commit_sha": "e703bc3a11ad2780c9167f98c25b9867c7b08797",
       "last_push_at": "2026-11-21T18:55:25Z",
       "new_commits_since_scan": 0,
       "latest_release": null,
-      "recent_commits": [
-        {
-          "sha": "e703bc3a11ad2780c9167f98c25b9867c7b08797",
-          "message": "init d3d12_xs",
-          "url": "https://github.com/Ender-0001/GDKScarlett/commit/e703bc3a11ad2780c9167f98c25b9867c7b08797",
-          "date": "2026-11-21T18:55:26Z"
-        },
-        {
-          "sha": "f016f6f08874216c50a5554b2af246c55ddee445",
-          "message": "Revise README",
-          "url": "https://github.com/Ender-0001/GDKScarlett/commit/f016f6f08874216c50a5554b2af246c55ddee445",
-          "date": "2026-11-21T18:22:40Z"
-        }
-      ],
-      "last_successful_scan": "2026-12-21T15:43:09Z",
+      "recent_commits": [],
+      "last_successful_scan": "2026-12-22T00:46:38Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
