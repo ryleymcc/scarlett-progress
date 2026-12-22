@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-22T00:46:38Z",
+  "generated_at": "2026-12-22T14:18:25Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1916,11 +1916,11 @@
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
       "stars": 1807,
-      "forks": 116,
+      "forks": 115,
       "open_prs": 24,
       "open_issues_estimate": 31,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 501,
+      "commits_30d": 454,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-25T13:19:29Z",
       "last_commit_sha": "a618736df799d21d9a565d08893355fc3c96fdf5",
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-22T00:46:38Z",
+      "last_successful_scan": "2026-12-22T14:18:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2128,11 +2128,11 @@
       "description_upstream": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly",
       "archived": false,
       "stars": 99,
-      "forks": 10,
+      "forks": 9,
       "open_prs": 0,
       "open_issues_estimate": 4,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 8,
+      "commits_30d": 2,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-22T22:42:06Z",
       "last_commit_sha": "4f66ea98423e02e1cbb1d6d068e55e3a98d408fd",
@@ -2151,21 +2151,9 @@
           "message": "Merge latest upstream master into shader-compute-readback",
           "url": "https://github.com/drycheetah84/TomBox/commit/4c5bff9ee23c07e8604a6ed18ded2203948f8594",
           "date": "2026-11-22T16:54:36Z"
-        },
-        {
-          "sha": "fae89a9fc5be4ed2ce3cb1eef1709174eb3029ba",
-          "message": "tools/dev: syms2pdb.py - symbol database to PDB (publics + section headers + matching GUID) via llvm-pdbutil",
-          "url": "https://github.com/drycheetah84/TomBox/commit/fae89a9fc5be4ed2ce3cb1eef1709174eb3029ba",
-          "date": "2026-11-22T03:08:48Z"
-        },
-        {
-          "sha": "6b6e23866bb4d5135c3d25975c164bfb28cbe947",
-          "message": "Runtime CPU: input-keyed shader cache (skips translation), texture-pump backoff",
-          "url": "https://github.com/drycheetah84/TomBox/commit/6b6e23866bb4d5135c3d25975c164bfb28cbe947",
-          "date": "2026-11-22T02:55:41Z"
         }
       ],
-      "last_successful_scan": "2026-12-22T00:46:38Z",
+      "last_successful_scan": "2026-12-22T14:18:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2251,40 +2239,15 @@
       "open_prs": 18,
       "open_issues_estimate": 6,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 23,
+      "commits_30d": 0,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-22T10:38:04Z",
       "last_commit_sha": "01c642cf62a6d9978f535e2c438c488ebcb4cd39",
       "last_push_at": "2026-11-22T10:38:07Z",
       "new_commits_since_scan": 0,
       "latest_release": null,
-      "recent_commits": [
-        {
-          "sha": "01c642cf62a6d9978f535e2c438c488ebcb4cd39",
-          "message": "Frame pacing: --fcap N replaces --uncapped; status refresh for fullscreen, rumble and pacing",
-          "url": "https://github.com/Freminet/ScarlettX/commit/01c642cf62a6d9978f535e2c438c488ebcb4cd39",
-          "date": "2026-11-22T10:38:04Z"
-        },
-        {
-          "sha": "7cfc38cb9ea0fdf1fd271da4af0dcfddb814f3ca",
-          "message": "Merge pull request #3",
-          "url": "https://github.com/Freminet/ScarlettX/commit/7cfc38cb9ea0fdf1fd271da4af0dcfddb814f3ca",
-          "date": "2026-11-22T10:32:26Z"
-        },
-        {
-          "sha": "0ea46efc1db3c68e586e9dd400c68dcd5e89e0b4",
-          "message": "Borderless fullscreen on Alt+Enter and controller rumble: follow-ups and status refresh",
-          "url": "https://github.com/Freminet/ScarlettX/commit/0ea46efc1db3c68e586e9dd400c68dcd5e89e0b4",
-          "date": "2026-11-22T10:19:27Z"
-        },
-        {
-          "sha": "8e825a8be406a66cc1ef6846d1d59b7021defac1",
-          "message": "Merge pull request #4",
-          "url": "https://github.com/Freminet/ScarlettX/commit/8e825a8be406a66cc1ef6846d1d59b7021defac1",
-          "date": "2026-11-22T10:18:33Z"
-        }
-      ],
-      "last_successful_scan": "2026-12-22T00:46:38Z",
+      "recent_commits": [],
+      "last_successful_scan": "2026-12-22T14:18:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2423,7 +2386,7 @@
       "open_prs": 6,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 359,
+      "commits_30d": 289,
       "commits_30d_capped": false,
       "last_commit_at": "2026-12-04T08:35:23Z",
       "last_commit_sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
@@ -2459,7 +2422,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-22T00:46:38Z",
+      "last_successful_scan": "2026-12-22T14:18:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3092,7 +3055,7 @@
       "open_prs": 1,
       "open_issues_estimate": 2,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 30,
+      "commits_30d": 14,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-24T00:30:33Z",
       "last_commit_sha": "0e436b3e1c654765b193c1cb705918fbf101b10b",
@@ -3125,7 +3088,7 @@
           "date": "2026-11-23T23:02:36Z"
         }
       ],
-      "last_successful_scan": "2026-12-22T00:46:38Z",
+      "last_successful_scan": "2026-12-22T14:18:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3227,7 +3190,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-22T00:46:38Z",
+      "last_successful_scan": "2026-12-22T14:18:25Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
