@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-23T23:11:50Z",
+  "generated_at": "2026-12-24T06:20:33Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1953,7 +1953,7 @@
           "date": "2026-11-25T13:19:29Z"
         }
       ],
-      "last_successful_scan": "2026-12-23T23:11:50Z",
+      "last_successful_scan": "2026-12-24T06:20:33Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2140,7 +2140,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-23T23:11:50Z",
+      "last_successful_scan": "2026-12-24T06:20:33Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2234,7 +2234,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-23T23:11:50Z",
+      "last_successful_scan": "2026-12-24T06:20:33Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2373,7 +2373,7 @@
       "open_prs": 6,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 174,
+      "commits_30d": 167,
       "commits_30d_capped": false,
       "last_commit_at": "2026-12-04T08:35:23Z",
       "last_commit_sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
@@ -2409,7 +2409,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-23T23:11:50Z",
+      "last_successful_scan": "2026-12-24T06:20:33Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3042,34 +3042,15 @@
       "open_prs": 1,
       "open_issues_estimate": 2,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 3,
+      "commits_30d": 0,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-24T00:30:33Z",
       "last_commit_sha": "0e436b3e1c654765b193c1cb705918fbf101b10b",
       "last_push_at": "2026-11-24T00:30:36Z",
       "new_commits_since_scan": 0,
       "latest_release": null,
-      "recent_commits": [
-        {
-          "sha": "0e436b3e1c654765b193c1cb705918fbf101b10b",
-          "message": "fix(tests): align ILocalGameInputReading and ILocalGIRead vtables with GDK v0 IGameInputReading",
-          "url": "https://github.com/vampiiblood/scarlett-layer/commit/0e436b3e1c654765b193c1cb705918fbf101b10b",
-          "date": "2026-11-24T00:30:33Z"
-        },
-        {
-          "sha": "de01a07e14a2e1bdef0aaeb61fa516c88568880a",
-          "message": "fix(d3d12_xs): remove duplicate shadowDst mirror blocks in CBV/UAV creation",
-          "url": "https://github.com/vampiiblood/scarlett-layer/commit/de01a07e14a2e1bdef0aaeb61fa516c88568880a",
-          "date": "2026-11-24T00:09:14Z"
-        },
-        {
-          "sha": "7e6e684222ffd81c5b06627183806599042e9c7b",
-          "message": "fix(d3d12_xs): 4KiB inline command-list pad, shadow descriptor heaps, UAV/RTV guards, and default topology fallback",
-          "url": "https://github.com/vampiiblood/scarlett-layer/commit/7e6e684222ffd81c5b06627183806599042e9c7b",
-          "date": "2026-11-24T00:07:36Z"
-        }
-      ],
-      "last_successful_scan": "2026-12-23T23:11:50Z",
+      "recent_commits": [],
+      "last_successful_scan": "2026-12-24T06:20:33Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3171,7 +3152,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-23T23:11:50Z",
+      "last_successful_scan": "2026-12-24T06:20:33Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
