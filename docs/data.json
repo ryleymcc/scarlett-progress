@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-25T06:22:51Z",
+  "generated_at": "2026-12-25T18:48:18Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1915,45 +1915,20 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1804,
+      "stars": 1803,
       "forks": 114,
       "open_prs": 24,
       "open_issues_estimate": 31,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 134,
+      "commits_30d": 0,
       "commits_30d_capped": false,
       "last_commit_at": "2026-11-25T13:19:29Z",
       "last_commit_sha": "a618736df799d21d9a565d08893355fc3c96fdf5",
       "last_push_at": "2026-11-25T13:47:56Z",
       "new_commits_since_scan": 0,
       "latest_release": null,
-      "recent_commits": [
-        {
-          "sha": "a618736df799d21d9a565d08893355fc3c96fdf5",
-          "message": "Merge #347: tombox-xshader: size structured buffer elements from the FSSM stride (stacked on #289)",
-          "url": "https://github.com/omonkeyz/xbox-emulator/commit/a618736df799d21d9a565d08893355fc3c96fdf5",
-          "date": "2026-11-25T13:19:29Z"
-        },
-        {
-          "sha": "b03b39b23a9152f07312c2f5b3ab30f87c8ba9d9",
-          "message": "tombox-xshader: size structured buffer elements from the FSSM stride",
-          "url": "https://github.com/omonkeyz/xbox-emulator/commit/b03b39b23a9152f07312c2f5b3ab30f87c8ba9d9",
-          "date": "2026-11-25T13:19:29Z"
-        },
-        {
-          "sha": "b96523a66db9b8194eab2b66ad21278cb0bd9b06",
-          "message": "Merge #330: tombox-xshader: take the user-data base from the FSSM stage slot",
-          "url": "https://github.com/omonkeyz/xbox-emulator/commit/b96523a66db9b8194eab2b66ad21278cb0bd9b06",
-          "date": "2026-11-25T13:19:29Z"
-        },
-        {
-          "sha": "4fcfe13eb27a70b2bcac10659f45dd340d6b0ad5",
-          "message": "tombox-xshader: take the user-data base from the FSSM stage slot",
-          "url": "https://github.com/omonkeyz/xbox-emulator/commit/4fcfe13eb27a70b2bcac10659f45dd340d6b0ad5",
-          "date": "2026-11-25T13:19:29Z"
-        }
-      ],
-      "last_successful_scan": "2026-12-25T06:22:51Z",
+      "recent_commits": [],
+      "last_successful_scan": "2026-12-25T18:48:18Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2127,7 +2102,7 @@
       "branch_scanned": "master",
       "description_upstream": "A Xbox Series X|S Emulator Designed to map and shim system apis to run games seamlessly",
       "archived": false,
-      "stars": 99,
+      "stars": 98,
       "forks": 9,
       "open_prs": 0,
       "open_issues_estimate": 4,
@@ -2140,7 +2115,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-25T06:22:51Z",
+      "last_successful_scan": "2026-12-25T18:48:18Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2221,7 +2196,7 @@
       "branch_scanned": "main",
       "description_upstream": "Experimental, clean-room Xbox Series X|S (Scarlett) HLE and compatibility layer for Windows x64.",
       "archived": false,
-      "stars": 272,
+      "stars": 271,
       "forks": 22,
       "open_prs": 18,
       "open_issues_estimate": 6,
@@ -2234,7 +2209,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-25T06:22:51Z",
+      "last_successful_scan": "2026-12-25T18:48:18Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2373,7 +2348,7 @@
       "open_prs": 6,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 130,
+      "commits_30d": 98,
       "commits_30d_capped": false,
       "last_commit_at": "2026-12-04T08:35:23Z",
       "last_commit_sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
@@ -2409,7 +2384,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-25T06:22:51Z",
+      "last_successful_scan": "2026-12-25T18:48:18Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3037,7 +3012,7 @@
       "branch_scanned": "main",
       "description_upstream": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables",
       "archived": false,
-      "stars": 48,
+      "stars": 47,
       "forks": 2,
       "open_prs": 1,
       "open_issues_estimate": 2,
@@ -3050,7 +3025,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-25T06:22:51Z",
+      "last_successful_scan": "2026-12-25T18:48:18Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3152,7 +3127,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-25T06:22:51Z",
+      "last_successful_scan": "2026-12-25T18:48:18Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
