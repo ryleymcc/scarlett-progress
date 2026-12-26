@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-25T18:48:18Z",
+  "generated_at": "2026-12-26T06:09:53Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1915,7 +1915,7 @@
       "branch_scanned": "main",
       "description_upstream": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
       "archived": false,
-      "stars": 1803,
+      "stars": 1802,
       "forks": 114,
       "open_prs": 24,
       "open_issues_estimate": 31,
@@ -1928,7 +1928,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-25T18:48:18Z",
+      "last_successful_scan": "2026-12-26T06:09:53Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2115,7 +2115,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-25T18:48:18Z",
+      "last_successful_scan": "2026-12-26T06:09:53Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2209,7 +2209,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-25T18:48:18Z",
+      "last_successful_scan": "2026-12-26T06:09:53Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2348,7 +2348,7 @@
       "open_prs": 6,
       "open_issues_estimate": 9,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
-      "commits_30d": 98,
+      "commits_30d": 71,
       "commits_30d_capped": false,
       "last_commit_at": "2026-12-04T08:35:23Z",
       "last_commit_sha": "ca028920ec163b0a175635f2a9277ccb67e32197",
@@ -2384,7 +2384,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-25T18:48:18Z",
+      "last_successful_scan": "2026-12-26T06:09:53Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3025,7 +3025,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-25T18:48:18Z",
+      "last_successful_scan": "2026-12-26T06:09:53Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3127,7 +3127,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-25T18:48:18Z",
+      "last_successful_scan": "2026-12-26T06:09:53Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
