@@ -1368,7 +1368,7 @@
       "projects": []
     }
   ],
-  "generated_at": "2026-12-30T06:46:19Z",
+  "generated_at": "2026-12-30T19:41:16Z",
   "collection": "Xbox Series X|S / Scarlett",
   "methodology": "Fully automated GitHub activity, source-code candidate symbol matrix, source-path categories, and upstream README metrics; no manual compatibility certification",
   "projects": [
@@ -1928,7 +1928,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-30T06:46:19Z",
+      "last_successful_scan": "2026-12-30T19:41:16Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2115,7 +2115,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-30T06:46:19Z",
+      "last_successful_scan": "2026-12-30T19:41:16Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2209,7 +2209,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-30T06:46:19Z",
+      "last_successful_scan": "2026-12-30T19:41:16Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -2384,7 +2384,7 @@
           "date": "2026-12-04T07:18:33Z"
         }
       ],
-      "last_successful_scan": "2026-12-30T06:46:19Z",
+      "last_successful_scan": "2026-12-30T19:41:16Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3013,8 +3013,8 @@
       "description_upstream": "Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted Xbox Series X|S (GDK) executables",
       "archived": false,
       "stars": 47,
-      "forks": 2,
-      "open_prs": 1,
+      "forks": 3,
+      "open_prs": 2,
       "open_issues_estimate": 2,
       "issues_note": "Repository open_issues_count minus open PRs; approximate",
       "commits_30d": 0,
@@ -3025,7 +3025,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-30T06:46:19Z",
+      "last_successful_scan": "2026-12-30T19:41:16Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,
@@ -3127,7 +3127,7 @@
       "new_commits_since_scan": 0,
       "latest_release": null,
       "recent_commits": [],
-      "last_successful_scan": "2026-12-30T06:46:19Z",
+      "last_successful_scan": "2026-12-30T19:41:16Z",
       "scan_error": null,
       "coverage": {
         "catalog_total": 20,

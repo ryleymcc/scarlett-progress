@@ -15,7 +15,7 @@ There is no reliable single percentage for “GTA VI emulation progress.” Comm
 ## Master status
 
 <!-- TRACKER_TABLE_START -->
-Latest snapshot: **2026-12-30T06:46:19Z**. Every count is upstream activity, **not** game compatibility.
+Latest snapshot: **2026-12-30T19:41:16Z**. Every count is upstream activity, **not** game compatibility.
 
 | Project | Commits (30d) | Last code commit | Open PRs | Stars | Published metrics |
 |---|---:|---|---:|---:|---:|
@@ -29,7 +29,7 @@ Latest snapshot: **2026-12-30T06:46:19Z**. Every count is upstream activity, **n
 | [AnyXboxX](https://github.com/LooperSalty/AnyXboxX) | 1000+ | 2026-11-28 ⚠ stale | 74 | 597 | 0 tracked |
 | [OpenScarlett](https://github.com/californiaAlmonds/OpenScarlett) | 655 | 2026-12-02 ⚠ stale | 2 | 109 | 2 tracked |
 | [TuxBox](https://github.com/brcly/TuxBox) | 1000+ | 2026-12-02 ⚠ stale | 15 | 421 | 0 tracked |
-| [scarlett-layer](https://github.com/jadeowaowa/scarlett-layer) | 0 | 2026-11-24 | 1 | 47 | 0 tracked |
+| [scarlett-layer](https://github.com/jadeowaowa/scarlett-layer) | 0 | 2026-11-24 | 2 | 47 | 0 tracked |
 | [GDKScarlett](https://github.com/Ender-0001/GDKScarlett) | 0 | 2026-11-21 | 0 | 17 | 0 tracked |
 | [americas-recomp](https://github.com/realdody/americas-recomp) (`xbox-series` branch) | 1000+ | 2026-11-22 ⚠ stale | 7 | 536 | 0 tracked |
 <!-- TRACKER_TABLE_END -->
